@@ -45,8 +45,14 @@ footer a{color:#c9a227}
 <div class="doors">
 <a href="https://lgda-technologies.github.io/lgda-room/">Enter the Room</a>
 <a class="member" href="https://buy.stripe.com/7sY4gB9UlbHRawq5RBbZe03">Listener Membership — $9.99/mo</a>
-<a href="#list">New episode, new archive entry</a>
+<a href="#list">Archive Notices</a>
 </div>
+<section class="chapter" id="recent"><p class="k">Recently Added</p>
+<ul>
+<li><span class="t">Episode One — Opening Night, Thursday Dec 17, 7 PM MST on YouTube</span><a class="buy" href="https://www.youtube.com/@slatorblacc">Watch</a></li>
+<li><span class="t">All nine chapters, now ownable on Bandcamp — full discography $105.67</span><a class="buy" href="https://slatorblacc.bandcamp.com/music">Own</a></li>
+<li><span class="t">Edition 01 cassette &amp; lathe vinyl, and The LGDA Archive, Volume One — capped pre-orders</span><a class="buy" href="#editions">See</a></li>
+</ul></section>
 <section class="chapter"><p class="k">Chapter 01</p><h2>Black Foot Ronin Vol. Two</h2>
 <ul><li><span class="n">01</span><span class="t">Midnight</span><span class="d">3:32</span>
 <button class="play" data-src="tracks/midnight.mp3" data-title="Midnight" aria-label="Play Midnight">▶ Play</button>
@@ -165,13 +171,13 @@ footer a{color:#c9a227}
 </section>
 
 <section class="list" id="list">
-<p class="k">The List</p>
-<h2>New episode. New archive entry.</h2>
-<p>One email when something real lands — a new episode, a new archive entry, a new record. Nothing else. No noise, no selling your address.</p>
-<form id="list-form" action="https://formsubmit.co/ajax/lgda.technologies31@gmail.com" method="POST">
+<p class="k">Archive Notices</p>
+<h2>New records. Archive films. Exhibitions.</h2>
+<p>One email when something real lands — a new record, an archive film, an exhibition. Nothing else. No noise, no selling your address.</p>
+<form id="list-form" action="https://formsubmit.co/ajax/a1e7a8aacf422181ffb5c145b5c3028f" method="POST">
 <input type="email" name="email" required placeholder="you@example.com" aria-label="Email address">
 <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-<button type="submit">Join the list</button>
+<button type="submit">Receive Archive Notices</button>
 </form>
 <p class="fine" id="list-msg">We keep the list ourselves. Unsubscribe by replying to any email.</p>
 </section>
@@ -185,7 +191,7 @@ footer a{color:#c9a227}
 const bar=document.getElementById('bar'),player=document.getElementById('player'),now=document.getElementById('now');
 document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('.play').forEach(x=>x.classList.remove('on'));b.classList.add('on');
-  bar.style.display='flex';now.textContent=b.dataset.title+' — preview';
+  bar.style.display='flex';now.textContent=b.dataset.title;
   player.src=b.dataset.src;player.play();
 }));
 </script>
@@ -215,11 +221,11 @@ document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',()=>{
     msg.textContent='Sending…';
     fetch(form.action,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
       body:JSON.stringify({email:email,source:src,returning_listener:returning?'yes':'no',
-        _subject:'LGDA Records list — new episode, new archive entry',_captcha:'false',
+        _subject:'Archive Notices — new signup',_captcha:'false',
         _honey:form.querySelector('input[name=_honey]').value})})
     .then(function(r){return r.json();})
     .then(function(d){
-      if(d&&(d.success==='true'||d.success===true)){msg.textContent='You are on the list. Next episode, you will hear it from us first.';form.reset();}
+      if(d&&(d.success==='true'||d.success===true)){msg.textContent='You are on Archive Notices. When something real lands, you will hear it from us first.';form.reset();}
       else{msg.innerHTML='That did not go through. Email us directly: <a href="mailto:lgda.technologies31@gmail.com?subject=LGDA%20Records%20list">lgda.technologies31@gmail.com</a>';}
     })
     .catch(function(){msg.innerHTML='That did not go through. Email us directly: <a href="mailto:lgda.technologies31@gmail.com?subject=LGDA%20Records%20list">lgda.technologies31@gmail.com</a>';});
