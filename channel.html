@@ -1,15 +1,15 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>LGDA</title>
-<meta name="description" content="LGDA. Films, series, archive. Watch here. Own the publication.">
+<title>LGDA Publishing</title>
+<meta name="description" content="LGDA Publishing. Now screening: publications to watch free. Then continue, read the archive, own the publication.">
 <style>
 *{box-sizing:border-box}body{background:#0A0A0A;color:#F3EDE3;font-family:Georgia,'Times New Roman',serif;margin:0;line-height:1.55}
 a{color:#B9974F;text-decoration:none}
 header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;gap:34px;padding:16px 4vw;background:linear-gradient(#0a0a0ae8,#0a0a0a00)}
-.logo{font-size:1.5rem;letter-spacing:.35em;color:#F3EDE3;display:flex;align-items:center;gap:12px}
+.logo{font-size:1.05rem;letter-spacing:.35em;color:#F3EDE3;display:flex;align-items:center;gap:12px}
 .symbol{width:30px;height:30px;border-radius:50%;background:#000;border:1px solid #B9974F;position:relative;flex:none}
 .symbol:after{content:'';position:absolute;left:50%;top:4px;bottom:4px;width:1px;background:#B9974F}
-nav{display:flex;gap:26px;letter-spacing:.18em;font-size:.78rem;text-transform:uppercase}
+nav.tabs{display:flex;gap:20px;letter-spacing:.14em;font-size:.72rem;text-transform:uppercase;overflow-x:auto;white-space:nowrap;max-width:62vw;padding-bottom:6px}nav.tabs a.active{color:#B9974F;border-bottom:1px solid #B9974F}
 nav a{color:#cfc9ba}nav a:hover{color:#B9974F}
 .join{margin-left:auto;border:1px solid #B9974F;padding:8px 16px;letter-spacing:.1em;font-size:.82rem}
 .join:hover{background:#B9974F;color:#0A0A0A}
@@ -54,31 +54,31 @@ section{border-top:1px solid #232323;padding:44px 0}
 #player .bar .spine{margin:0}
 #close{margin-left:auto;background:none;border:1px solid #555;color:#F3EDE3;padding:8px 18px;cursor:pointer;font-family:inherit;letter-spacing:.1em}
 #close:hover{border-color:#B9974F;color:#B9974F}
+#after-watch{display:none;padding:28px 4vw 44px;text-align:center}#after-watch.open{display:block}#after-watch .btn{margin:6px}
 #player video{flex:1;width:100%;min-height:0;background:#000}
 footer{text-align:center;color:#777;font-size:.86rem;padding:40px 4vw 70px;border-top:1px solid #232323}
-@media(max-width:640px){nav{display:none}.card{flex-basis:240px}}
+@media(max-width:640px){nav.tabs{max-width:52vw}.card{flex-basis:240px}}
 </style></head><body>
 <header>
-<a class="logo" href="channel.html"><span class="symbol"></span>LGDA</a>
-<nav><a href="#films">Films</a><a href="#series">Series</a><a href="#archive">Archive</a><a href="#shop">Shop</a></nav>
-<a class="join" href="https://buy.stripe.com/7sY4gB9UlbHRawq5RBbZe03">Join — $9.99/mo</a>
+<a class="logo" href="channel.html"><span class="symbol"></span>LGDA&nbsp;PUBLISHING</a>
+<nav class="tabs"><a href="#" data-tab="home" onclick="return tab(this)">Home</a><a href="#" data-tab="films" onclick="return tab(this)">Films</a><a href="#" data-tab="series" onclick="return tab(this)">Series</a><a href="#" data-tab="documentary" onclick="return tab(this)">Documentary</a><a href="#" data-tab="drama" onclick="return tab(this)">Drama</a><a href="#" data-tab="comedy" onclick="return tab(this)">Comedy</a><a href="#" data-tab="action" onclick="return tab(this)">Action</a><a href="#" data-tab="thriller" onclick="return tab(this)">Thriller</a><a href="#" data-tab="horror" onclick="return tab(this)">Horror</a><a href="#" data-tab="romance" onclick="return tab(this)">Romance</a><a href="#" data-tab="sci-fi" onclick="return tab(this)">Sci-Fi</a><a href="#" data-tab="animation" onclick="return tab(this)">Animation</a><a href="#" data-tab="kids-family" onclick="return tab(this)">Kids/Family</a><a href="#" data-tab="sports" onclick="return tab(this)">Sports</a><a href="#" data-tab="skate" onclick="return tab(this)">Skate</a><a href="#" data-tab="archive" onclick="return tab(this)">Archive</a><a href="#" data-tab="originals" onclick="return tab(this)">Originals</a><a href="#" data-tab="editions" onclick="return tab(this)">Editions</a><a href="#" data-tab="membership" onclick="return tab(this)">Membership</a><a href="#" data-tab="search" onclick="return tab(this)">Search</a><a href="#" data-tab="my-list" onclick="return tab(this)">My List</a></nav>
+<a class="join" href="https://buy.stripe.com/7sY4gB9UlbHRawq5RBbZe03">Membership</a>
 </header>
 
 <div class="hero">
 <img class="bg" id="hero-bg" src="posters/grand-entrance.jpg" alt="">
 <div class="shade"></div>
 <div class="inner">
-<p class="k" id="hero-k">LGDA · Films published by the house</p>
+<p class="k" id="hero-k">Now Screening · Publication 010</p>
 <h1 id="hero-title">Grand Entrance</h1>
 <p id="hero-desc">A short film. A man wakes, sits at a desk, and works. Music by Slator Blacc.</p><p class="credits" id="hero-credits"><b>Director:</b> Tahmire Solhee Robinson<br><b>Writer:</b> Tahmire Solhee Robinson<br><b>Producer:</b> Live Great Die Awesome Films<br><b>Cast:</b> Slator Blacc<br><b>Year:</b> 2023 · <b>Runtime:</b> 2:07</p>
-<button class="btn" id="hero-play" onclick="playHero()">▶&nbsp; Play</button>
-<a class="btn ghost" href="#shop">Collector Editions</a>
+<button class="btn" id="hero-play" onclick="playHero()">▶&nbsp; Watch</button>
 </div>
 </div>
 
 <main>
-<div class="row" id="films">
-<h2>Films</h2>
+<div class="row" id="films" data-cat="films drama thriller">
+<h2>Publications</h2>
 <div class="rail">
 <div class="card" onclick="play('media/grand-entrance.mp4','Grand Entrance','LGDA 010 · Short Film · 2023 · 2:07')">
 <div class="thumb"><img src="posters/grand-entrance.jpg" alt="Grand Entrance"><div class="play">▶</div></div>
@@ -95,8 +95,8 @@ footer{text-align:center;color:#777;font-size:.86rem;padding:40px 4vw 70px;borde
 </div>
 </div>
 
-<div class="row" id="publications">
-<h2>Publications</h2>
+<div class="row" id="publications" data-cat="films archive drama">
+<h2>Archive Publications</h2>
 <div class="rail">
 <div class="card" onclick="play('media/within-our-gates-1920.mp4','Within Our Gates','LGDA 013 · Film · 1920 · about 80 min · Oscar Micheaux')">
 <div class="thumb"><img src="posters/within-our-gates-1920.jpg" alt="Within Our Gates" loading="lazy"><div class="play">▶</div></div>
@@ -107,12 +107,12 @@ footer{text-align:center;color:#777;font-size:.86rem;padding:40px 4vw 70px;borde
 <div class="body"><p class="spine">LGDA 014</p><h3>Body and Soul</h3><p>An escaped convict poses as a reverend in a Georgia town and schemes to rob his congregation. Silent film.</p><p class="credits"><b>Writer / Director / Producer:</b> Oscar Micheaux<br><b>Cast:</b> Paul Robeson, Mercedes Gilbert, Julia Theresa Russell<br><b>Production:</b> Micheaux Film Corporation<br><b>Year:</b> 1925 · <b>Runtime:</b> about 79 min</p></div></div>
 </div>
 
-<div class="row" id="series">
+<div class="row" id="series" data-cat="series documentary originals">
 <h2>Series — LGDA Archives</h2>
 <div class="rail" id="rail-series"></div>
 </div>
 
-<div class="row" id="archive">
+<div class="row" id="archive" data-cat="archive films">
 <h2>From the Archive</h2>
 <div class="rail">
 <div class="card" onclick="play('media/within-our-gates-1920.mp4','Within Our Gates','LGDA 013 · Film · 1920 · about 80 min · Oscar Micheaux')"><div class="thumb"><img src="posters/within-our-gates-1920.jpg" alt="Within Our Gates" loading="lazy"><div class="play">▶</div></div><div class="body"><p class="spine">LGDA 013</p><h3>Within Our Gates</h3><p>1920 · Oscar Micheaux. Silent film, about 80 min.</p></div></div>
@@ -122,7 +122,29 @@ footer{text-align:center;color:#777;font-size:.86rem;padding:40px 4vw 70px;borde
 <p class="fine">Archive films are added after rights and source are confirmed.</p>
 </div>
 
-<section class="stay" id="join">
+<div class="row" id="skate" data-cat="skate sports documentary archive"><h2>Skate</h2><div class="rail">
+<div class="card" onclick="play('media/skateboard-sense.mp4','Skateboard Sense','LGDA SKATE 001 · 1976 · 9:14')"><div class="thumb"><img src="posters/skateboard-sense.jpg" alt="Skateboard Sense" loading="lazy"><div class="play">▶</div></div><div class="body"><p class="spine">LGDA SKATE 001</p><h3>Skateboard Sense</h3><p>A safety film about the then-new hobby of skateboarding.</p><p class="credits"><b>Producer:</b> Sid Davis Productions<br><b>Year:</b> 1976 · <b>Runtime:</b> 9:14<br><b>Rights:</b> Public domain dedication via Prelinger Archives / Internet Archive</p></div></div>
+<div class="card"><div class="body"><p class="spine">Coming to LGDA</p><h3>Skate films</h3><p>More skate titles are added only after rights and source are confirmed.</p></div></div>
+</div></div>
+<div class="row" data-cat="documentary"><h2>Documentary</h2><div class="rail"><div class="card"><div class="body"><p class="spine">Coming to LGDA</p><h3>Documentary</h3><p>Titles are added after rights and source are confirmed.</p></div></div></div></div>
+<div class="row" data-cat="comedy"><h2>Comedy</h2><div class="rail"><div class="card"><div class="body"><p class="spine">Coming to LGDA</p><h3>Comedy</h3><p>Titles are added after rights and source are confirmed.</p></div></div></div></div>
+<div class="row" data-cat="action"><h2>Action</h2><div class="rail"><div class="card"><div class="body"><p class="spine">Coming to LGDA</p><h3>Action</h3><p>Titles are added after rights and source are confirmed.</p></div></div></div></div>
+<div class="row" data-cat="horror"><h2>Horror</h2><div class="rail"><div class="card"><div class="body"><p class="spine">Coming to LGDA</p><h3>Horror</h3><p>Titles are added after rights and source are confirmed.</p></div></div></div></div>
+<div class="row" data-cat="romance"><h2>Romance</h2><div class="rail"><div class="card"><div class="body"><p class="spine">Coming to LGDA</p><h3>Romance</h3><p>Titles are added after rights and source are confirmed.</p></div></div></div></div>
+<div class="row" data-cat="sci-fi"><h2>Sci-Fi</h2><div class="rail"><div class="card"><div class="body"><p class="spine">Coming to LGDA</p><h3>Sci-Fi</h3><p>Titles are added after rights and source are confirmed.</p></div></div></div></div>
+<div class="row" data-cat="animation"><h2>Animation</h2><div class="rail"><div class="card"><div class="body"><p class="spine">Coming to LGDA</p><h3>Animation</h3><p>Titles are added after rights and source are confirmed.</p></div></div></div></div>
+<div class="row" data-cat="kids-family"><h2>Kids/Family</h2><div class="rail"><div class="card"><div class="body"><p class="spine">Coming to LGDA</p><h3>Kids/Family</h3><p>Titles are added after rights and source are confirmed.</p></div></div></div></div>
+<div class="row" data-cat="sports"><h2>Sports</h2><div class="rail"><div class="card"><div class="body"><p class="spine">Coming to LGDA</p><h3>Sports</h3><p>Titles are added after rights and source are confirmed.</p></div></div></div></div>
+<div class="row" data-cat="search"><h2>Search</h2><p><input id="q" placeholder="Search titles" oninput="searchTitles(this.value)" style="background:#111;color:#F3EDE3;border:1px solid #444;padding:12px;width:min(520px,90%)"></p><div class="rail" id="search-results"></div></div>
+<div class="row" data-cat="my-list"><h2>My List</h2><div class="rail" id="my-list-rail"><div class="card"><div class="body"><p class="spine">My List</p><h3>Nothing saved yet</h3><p>Saved titles will appear here on this device.</p></div></div></div></div>
+<section class="stay" id="after">
+<p class="k">After the screening</p>
+<h2 style="font-weight:normal;font-size:1.7rem;margin:.2em 0">Continue. Read the Archive. Own the Publication.</h2>
+<p>The purchase comes after the experience.</p>
+<p><a class="btn ghost" href="#series">Continue</a> <a class="btn ghost" href="#archive">Read the Archive</a> <a class="btn" href="#shop">Own the Publication</a></p>
+</section>
+
+<section class="stay" id="join" data-cat="membership">
 <p class="k">Subscription</p>
 <h2 style="font-weight:normal;font-size:1.7rem;margin:.2em 0">Stay with LGDA.</h2>
 <p>Members get early screenings of new films, archive access, and first access to collector editions.</p>
@@ -135,9 +157,9 @@ footer{text-align:center;color:#777;font-size:.86rem;padding:40px 4vw 70px;borde
 <p><a class="btn ghost" href="index.html#list">Claim a founding number — Archive Notices</a></p>
 </section>
 
-<section id="shop">
-<p class="k">Shop · Collector Editions · Physical Media</p>
-<h2 style="font-weight:normal;font-size:1.7rem;margin:.2em 0 .4em">Physical editions.</h2>
+<section id="shop" data-cat="editions">
+<p class="k">Own the Publication · Collector Editions · Physical Media</p>
+<h2 style="font-weight:normal;font-size:1.7rem;margin:.2em 0 .4em">Own the publication.</h2>
 <p style="color:#cfc9ba">Numbered, capped, threshold pre-order, no repress. Full refund if a threshold is missed. Shipping is charged at fulfillment, not added at checkout.</p>
 <div class="grid shop">
 <div class="card"><h3>Publication 001 — 75 Maryvale's, Edition 01 Cassette</h3><p>Numbered cassette. Cap 50, threshold 20 preorders. Music by Slator Blacc.</p><p class="price">$25</p><p><a href="https://buy.stripe.com/5kQ14p9UlbHR482bbVbZe05">Pre-order</a> · <a href="edition.html">Edition notes</a></p></div>
@@ -149,20 +171,21 @@ footer{text-align:center;color:#777;font-size:.86rem;padding:40px 4vw 70px;borde
 </main>
 
 <footer>
-<p><a href="index.html">LGDA</a> · <a href="submissions.html">Publish with LGDA</a></p>
+<p><a href="index.html">LGDA Publishing</a> · <a href="submissions.html">Publish with LGDA</a></p>
 <p>LGDA Technologies, Phoenix, Arizona.</p>
 </footer>
 
 <div id="player">
 <div class="bar"><span class="symbol"></span><div><p class="spine" id="p-meta"></p><h3 id="p-title"></h3></div><button id="close" onclick="stop()">✕ Close</button></div>
 <video id="video" controls playsinline preload="metadata"></video>
+<div id="after-watch"><p class="k">After the screening</p><p><button class="btn ghost" onclick="stop();location.hash='series'">Continue</button><button class="btn ghost" onclick="stop();location.hash='archive'">Read the Archive</button><button class="btn" onclick="stop();location.hash='shop'">Own the Publication</button></p></div>
 </div>
 
 <script>
 var EP=[
-['001','Episode One — 2017–2023','3:52','Interview footage from 2017 to 2023. Tahmire Robinson talks about starting LGDA and making records.','BoundToCreate (2017), RWRS (2020), Beer with Peers (2023)','None'],
+['001','Episode One — 2017–2023','3:52','Interview footage from 2017 to 2023. Tahmire Robinson talks about starting LGDA.','BoundToCreate (2017), RWRS (2020), Beer with Peers (2023)','None'],
 ['002','Episode Two — Ownership','4:05','Interview footage about owning the label, selling direct, and building LGDA as a company.','RapRoots (2020), BoundToCreate (2017), Beer with Peers (2023)','None in the episode'],
-['003','Episode Three — Presence','4:09','Interview and film footage from 2017 to 2023, including the Grand Entrance short film.','BoundToCreate (2017), RWRS (2020), Grand Entrance (2023), Beer with Peers (2023)','Not credited in LGDA records'],
+['003','Episode Three — Presence','4:09','Interview and film footage from 2017 to 2023, including the Grand Entrance short film.','BoundToCreate (2017), RWRS (2020), Grand Entrance (2023), Beer with Peers (2023)','Not credited'],
 ['004','Episode Four — West Side','4:34','Interview footage about the west side of Phoenix, Maryvale, and funding his own shows.','RWRS (2020), Beer with Peers (2023), RapRoots (2020)','Stone Mountain, on title and end cards'],
 ['005','Episode Five — Stillness','3:20','Interview footage about depression, sitting with himself during COVID, and relief.','BoundToCreate (2017), RapRoots (2020), Beer with Peers (2023)','Yellow Italy, on title and end cards'],
 ['006','Episode Six — The Room He Built','4:40','Interview footage about making the Midnight video, hard years, and building LGDA.','RapRoots (2020), founder live footage (2018 file, show date unconfirmed)','One Of Us and Been With Us, on title and end cards'],
@@ -172,7 +195,7 @@ var EP=[
 ];
 function slug(e){return 'episode-0'+parseInt(e[0],10);}
 function card(e){
- var credits='<p class="credits"><b>Featuring:</b> Tahmire Robinson<br><b>Writer / Director:</b> Not credited in LGDA records<br><b>Source footage:</b> '+e[4]+'<br><b>Music:</b> '+e[5]+'<br><b>Year:</b> 2026 · <b>Runtime:</b> '+e[2]+'</p>';
+ var credits='<p class="credits"><b>Featuring:</b> Tahmire Robinson<br><b>Writer / Director:</b> Not credited<br><b>Source footage:</b> '+e[4]+'<br><b>Music:</b> '+e[5]+'<br><b>Year:</b> 2026 · <b>Runtime:</b> '+e[2]+'</p>';
  return '<div class="card" onclick="play(\'media/'+slug(e)+'.mp4\',\''+e[1].replace(/'/g,"\'")+'\',\'LGDA '+e[0]+' · 2026 · '+e[2]+'\')">'
  +'<div class="thumb"><img src="posters/'+slug(e)+'.jpg" alt="'+e[1]+'" loading="lazy"><div class="play">▶</div></div>'
  +'<div class="body"><p class="spine">LGDA '+e[0]+'</p><h3>'+e[1]+'</h3><p>'+e[3]+'</p>'+credits+'</div></div>';
@@ -180,21 +203,28 @@ function card(e){
 document.getElementById('rail-series').innerHTML=EP.map(card).join('');
 
 var HERO=[
-{bg:'posters/grand-entrance.jpg',k:'LGDA 010 · Short Film · 2023',t:'Grand Entrance',d:'A short film. A man wakes, sits at a desk, and works. Music by Slator Blacc.',c:'<b>Director:</b> Tahmire Solhee Robinson<br><b>Writer:</b> Tahmire Solhee Robinson<br><b>Producer:</b> Live Great Die Awesome Films<br><b>Cast:</b> Slator Blacc<br><b>Year:</b> 2023 · <b>Runtime:</b> 2:07',src:'media/grand-entrance.mp4',meta:'LGDA 010 · Short Film · 2023 · 2:07'},
-{bg:'posters/detour-1945.jpg',k:'LGDA 011 · Film · 1945',t:'Detour',d:'A pianist hitchhiking to California picks up a dead man\'s car and identity, then picks up a woman who knows it.',c:'<b>Director:</b> Edgar G. Ulmer<br><b>Writer:</b> Martin Goldsmith<br><b>Producer:</b> Leon Fromkess<br><b>Year:</b> 1945 · <b>Runtime:</b> 68 min',src:'media/detour-1945.mp4',meta:'LGDA 011 · Film · 1945 · 68 min'},
-{bg:'posters/the-hitch-hiker-1953.jpg',k:'LGDA 012 · Film · 1953',t:'The Hitch-Hiker',d:'Two friends driving to Mexico pick up a hitchhiker who takes them hostage at gunpoint.',c:'<b>Director:</b> Ida Lupino<br><b>Writers:</b> Ida Lupino, Collier Young<br><b>Producer:</b> Collier Young<br><b>Year:</b> 1953 · <b>Runtime:</b> 71 min',src:'media/the-hitch-hiker-1953.mp4',meta:'LGDA 012 · Film · 1953 · 71 min'}
+{bg:'posters/grand-entrance.jpg',k:'Now Screening · Publication 010 · Short Film · 2023',t:'Grand Entrance',d:'A short film. A man wakes, sits at a desk, and works. Music by Slator Blacc.',c:'<b>Director:</b> Tahmire Solhee Robinson<br><b>Writer:</b> Tahmire Solhee Robinson<br><b>Producer:</b> Live Great Die Awesome Films<br><b>Cast:</b> Slator Blacc<br><b>Year:</b> 2023 · <b>Runtime:</b> 2:07',src:'media/grand-entrance.mp4',meta:'LGDA 010 · Short Film · 2023 · 2:07'},
+{bg:'posters/detour-1945.jpg',k:'Now Screening · Publication 011 · Film · 1945',t:'Detour',d:'A pianist hitchhiking to California picks up a dead man\'s car and identity, then picks up a woman who knows it.',c:'<b>Director:</b> Edgar G. Ulmer<br><b>Writer:</b> Martin Goldsmith<br><b>Producer:</b> Leon Fromkess<br><b>Year:</b> 1945 · <b>Runtime:</b> 68 min',src:'media/detour-1945.mp4',meta:'LGDA 011 · Film · 1945 · 68 min'},
+{bg:'posters/the-hitch-hiker-1953.jpg',k:'Now Screening · Publication 012 · Film · 1953',t:'The Hitch-Hiker',d:'Two friends driving to Mexico pick up a hitchhiker who takes them hostage at gunpoint.',c:'<b>Director:</b> Ida Lupino<br><b>Writers:</b> Ida Lupino, Collier Young<br><b>Producer:</b> Collier Young<br><b>Year:</b> 1953 · <b>Runtime:</b> 71 min',src:'media/the-hitch-hiker-1953.mp4',meta:'LGDA 012 · Film · 1953 · 71 min'}
 ];
 var hi=0;
 function setHero(i){hi=i;var h=HERO[i];document.getElementById('hero-bg').src=h.bg;document.getElementById('hero-k').textContent=h.k;document.getElementById('hero-title').textContent=h.t;document.getElementById('hero-desc').textContent=h.d;document.getElementById('hero-credits').innerHTML=h.c;}
 function playHero(){var h=HERO[hi];play(h.src,h.t,h.meta);}
 setInterval(function(){setHero((hi+1)%HERO.length);},9000);
+
+function tab(a){var c=a.dataset.tab;document.querySelectorAll('nav.tabs a').forEach(x=>x.classList.toggle('active',x===a));
+ document.querySelectorAll('[data-cat]').forEach(el=>{el.style.display=(c==='home'||el.dataset.cat.split(' ').includes(c))?'':'none';});
+ document.querySelector('.hero').style.display=(c==='home')?'':'none';window.scrollTo({top:0,behavior:'smooth'});return false;}
+function searchTitles(q){q=q.toLowerCase();var cards=[...document.querySelectorAll('.card')].filter(c=>c.textContent.toLowerCase().includes(q)&&q);
+ document.getElementById('search-results').innerHTML=cards.slice(0,12).map(c=>'<div class="card"><div class="body">'+c.querySelector('.body').innerHTML+'</div></div>').join('')||'<p class="fine">No matches.</p>';}
 var P=document.getElementById('player'),V=document.getElementById('video');
 function play(src,title,meta){
  document.getElementById('p-title').textContent=title;
  document.getElementById('p-meta').textContent=meta;
- V.src=src; P.classList.add('open'); document.body.style.overflow='hidden';
+ document.getElementById('after-watch').classList.remove('open'); V.src=src; P.classList.add('open'); document.body.style.overflow='hidden';
  V.play();
 }
+V.addEventListener('ended',function(){document.getElementById('after-watch').classList.add('open');});
 function stop(){ V.pause(); V.removeAttribute('src'); V.load(); P.classList.remove('open'); document.body.style.overflow=''; }
 document.addEventListener('keydown',function(e){ if(e.key==='Escape') stop(); });
 </script>
