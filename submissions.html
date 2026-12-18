@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Publish With LGDA — Film Submissions</title>
+<meta name="description" content="LGDA publishes selected films by other filmmakers: streaming on LGDA's own service, numbered collector physical editions, archive context. Filmmakers keep their masters. No fee.">
+<style>
+*{box-sizing:border-box}body{background:#0A0A0A;color:#F3EDE3;font-family:Georgia,'Times New Roman',serif;margin:0;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:72px 24px 140px}
+.mark{color:#B9974F;font-size:1.4rem;text-align:center}
+h1{text-align:center;font-weight:normal;letter-spacing:.35em;font-size:2rem;margin:.2em 0 0}
+.sub{text-align:center;letter-spacing:.25em;color:#999;font-size:.85rem;text-transform:uppercase}
+.lede{text-align:center;max-width:560px;margin:2em auto;color:#cfc9ba}
+.k{color:#B9974F;letter-spacing:.3em;font-size:.75rem;text-transform:uppercase;margin:0}
+h2{font-weight:normal;font-size:1.5rem;margin:.2em 0 .6em}
+section{border-top:1px solid #2a2a2a;padding:2.2em 0}
+section p{color:#cfc9ba;max-width:620px}
+ul{color:#cfc9ba;max-width:620px;padding-left:1.2em}
+li{padding:4px 0}
+form{display:grid;gap:14px;max-width:560px;margin:1.4em 0}
+label{letter-spacing:.15em;font-size:.8rem;text-transform:uppercase;color:#999}
+input,textarea{background:#0d0d0d;border:1px solid #444;color:#F3EDE3;padding:12px 14px;font-family:inherit;width:100%}
+input:focus,textarea:focus{outline:none;border-color:#B9974F}
+button{background:none;border:1px solid #B9974F;color:#B9974F;padding:12px 18px;cursor:pointer;font-family:inherit;letter-spacing:.08em;justify-self:start}
+button:hover{background:#B9974F;color:#0A0A0A}
+.fine{font-size:.85rem;color:#888}
+.doors{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:2em 0}
+.doors a{border:1px solid #B9974F;color:#B9974F;padding:10px 18px;text-decoration:none;letter-spacing:.08em}
+.doors a:hover{background:#B9974F;color:#0A0A0A}
+footer{text-align:center;color:#777;font-size:.85rem;margin-top:4em}
+footer a{color:#B9974F}
+@media(max-width:560px){h1{font-size:1.4rem}}
+</style></head><body><div class="wrap">
+<p class="mark">◈</p><h1>LGDA</h1><p class="sub">Publish With LGDA</p>
+<p class="lede">LGDA is an independent publishing institution. Films are the publication. We publish our own work — and selected films by other filmmakers.</p>
+<div class="doors">
+<a href="channel.html">Watch on LGDA</a>
+<a href="index.html">LGDA</a>
+<a href="#submit">Submit a Film</a>
+</div>
+
+<section>
+<p class="k">The Publication</p>
+<h2>Your film, published — not uploaded.</h2>
+<p>A film published by LGDA enters a numbered catalog. It streams on LGDA's own service beside our episodes and archive films, presented with poster, credits, and context. It becomes a physical collector edition — capped, numbered, manufactured at threshold, with the score and archive inside. Few films. Presented properly. Kept.</p>
+<ul>
+<li>You keep your masters. LGDA publishes; LGDA does not acquire ownership.</li>
+<li>No submission fee. No publishing fee. No pay-to-play.</li>
+<li>Non-exclusive by default, subject to the edition window agreed in writing.</li>
+<li>Threshold editions: if a threshold does not clear, pre-orders refund.</li>
+<li>Written agreement before anything streams, sells, or is announced.</li>
+</ul>
+</section>
+
+<section>
+<p class="k">Selection</p>
+<h2>Cinematic before commercial.</h2>
+<p>Finished short films and short documentaries first. Composition, pacing, color, sound — work made to be kept, not scrolled past. Place, memory, identity, process: a world with a thread a collector can follow. Arizona and Southwest work is the first circle; the standard travels.</p>
+<p>Selection is editorial and slow on purpose. Not every good film belongs in this catalog, and that is the point.</p>
+</section>
+
+<section id="submit">
+<p class="k">Submit</p>
+<h2>Send the film.</h2>
+<p>Submitting authorizes review only. LGDA watches everything submitted. Selected filmmakers get a publishing conversation — edition, threshold, window, terms — in writing, before anything moves.</p>
+<form id="submit-form" action="https://formsubmit.co/ajax/a1e7a8aacf422181ffb5c145b5c3028f" method="POST">
+<div><label for="name">Your name</label><input id="name" name="name" required autocomplete="name"></div>
+<div><label for="email">Email</label><input id="email" type="email" name="email" required autocomplete="email" placeholder="you@example.com"></div>
+<div><label for="title">Film title</label><input id="title" name="film_title" required></div>
+<div><label for="runtime">Runtime</label><input id="runtime" name="runtime" required placeholder="e.g. 12 minutes"></div>
+<div><label for="link">Screener link</label><input id="link" name="screener_link" required placeholder="Private link welcome; include password below if needed"></div>
+<div><label for="logline">Logline — one line</label><input id="logline" name="logline" required></div>
+<div><label for="rights">Rights statement</label><textarea id="rights" name="rights" rows="3" required placeholder="Who holds the film, music, footage, and artwork rights?"></textarea></div>
+<div><label for="note">Anything else</label><textarea id="note" name="note" rows="3" placeholder="Screener password, festival status, where the film lives now"></textarea></div>
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<button type="submit">Submit for Review</button>
+</form>
+<p class="fine" id="submit-msg">We keep submissions ourselves. No fee, ever. If the form fails, email lgda.technologies31@gmail.com with the same details.</p>
+</section>
+
+<footer>
+<p>Film. Records. Archive.</p>
+<p>LGDA Technologies, Phoenix, Arizona.</p>
+</footer></div>
+<script>
+(function(){
+  var form=document.getElementById('submit-form'),msg=document.getElementById('submit-msg');
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    msg.textContent='Sending…';
+    var data={_subject:'LGDA film submission — '+form.film_title.value,_captcha:'false',_honey:form._honey.value};
+    ['name','email','film_title','runtime','screener_link','logline','rights','note'].forEach(function(k){data[k]=form[k].value.trim();});
+    fetch(form.action,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+    .then(function(r){return r.json();})
+    .then(function(d){
+      if(d&&(d.success==='true'||d.success===true)){msg.textContent='Received. LGDA watches everything submitted. If your film belongs in the catalog, you will hear from the team.';form.reset();}
+      else{msg.innerHTML='That did not go through. Email us directly: <a href="mailto:lgda.technologies31@gmail.com?subject=LGDA%20film%20submission">lgda.technologies31@gmail.com</a>';}
+    })
+    .catch(function(){msg.innerHTML='That did not go through. Email us directly: <a href="mailto:lgda.technologies31@gmail.com?subject=LGDA%20film%20submission">lgda.technologies31@gmail.com</a>';});
+  });
+})();
+</script></body></html>
