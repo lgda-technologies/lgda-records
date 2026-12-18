@@ -29,6 +29,9 @@ main{padding:0 4vw 110px}
 .row{margin:0;padding:64px 0 8px;border-bottom:1px solid #c9c0ab}
 .row h2{font-weight:700;font-size:clamp(1.8rem,3.5vw,2.8rem);margin:0 0 36px;letter-spacing:-.03em}
 .rail{display:grid;grid-template-columns:repeat(3,1fr);gap:48px 32px;padding-bottom:48px}
+.rail.swipe{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:32px;padding-bottom:48px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#B9974F transparent}
+.rail.swipe::-webkit-scrollbar{height:4px}.rail.swipe::-webkit-scrollbar-thumb{background:#B9974F}
+.rail.swipe .card{flex:0 0 min(420px,82vw);scroll-snap-align:start}
 .card{cursor:pointer;background:transparent}
 .card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0A0A0A}
 .card img{width:100%;height:100%;object-fit:cover;display:block}
@@ -85,11 +88,10 @@ input#q{background:#fff!important;color:#0A0A0A!important;border:1px solid #0A0A
 <main>
 <div class="row" id="films" data-cat="films drama thriller">
 <h2>Publications</h2>
-<div class="rail">
+<div class="rail swipe">
 <div class="card" onclick="play('media/grand-entrance.mp4','Grand Entrance','LGDA 010 · Short Film · 2023 · 2:07')">
 <div class="thumb"><img src="posters/grand-entrance.jpg" alt="Grand Entrance"><div class="play">▶</div></div>
 <div class="body"><p class="spine">LGDA 010</p><h3>Grand Entrance</h3><p>A short film. A man wakes, sits at a desk, and works.</p><p class="credits"><b>Director:</b> Tahmire Solhee Robinson<br><b>Writer:</b> Tahmire Solhee Robinson<br><b>Producer:</b> Live Great Die Awesome Films<br><b>Cast:</b> Slator Blacc<br><b>Year:</b> 2023 · <b>Runtime:</b> 2:07</p></div>
-</div>
 </div>
 <div class="card" onclick="play('media/detour-1945.mp4','Detour','LGDA 011 · Film · 1945 · 68 min · Edgar G. Ulmer')">
 <div class="thumb"><img src="posters/detour-1945.jpg" alt="Detour" loading="lazy"><div class="play">▶</div></div>
@@ -100,27 +102,28 @@ input#q{background:#fff!important;color:#0A0A0A!important;border:1px solid #0A0A
 <div class="body"><p class="spine">LGDA 012</p><h3>The Hitch-Hiker</h3><p>Two friends driving to Mexico pick up a hitchhiker who takes them hostage at gunpoint.</p><p class="credits"><b>Director:</b> Ida Lupino<br><b>Writers:</b> Ida Lupino, Collier Young<br><b>Producer:</b> Collier Young<br><b>Cast:</b> Edmond O'Brien, Frank Lovejoy, William Talman<br><b>Year:</b> 1953 · <b>Runtime:</b> 71 min</p></div>
 </div>
 </div>
+</div>
 
 <div class="row" id="publications" data-cat="films archive drama">
 <h2>Archive Publications</h2>
-<div class="rail">
+<div class="rail swipe">
 <div class="card" onclick="play('media/within-our-gates-1920.mp4','Within Our Gates','LGDA 013 · Film · 1920 · about 80 min · Oscar Micheaux')">
 <div class="thumb"><img src="posters/within-our-gates-1920.jpg" alt="Within Our Gates" loading="lazy"><div class="play">▶</div></div>
 <div class="body"><p class="spine">LGDA 013</p><h3>Within Our Gates</h3><p>A teacher travels north to raise money for a school for Black children in the South. Silent film. Contains racist violence.</p><p class="credits"><b>Writer / Director / Producer:</b> Oscar Micheaux<br><b>Cast:</b> Evelyn Preer, Floy Clements, Charles D. Lucas<br><b>Production:</b> Micheaux Book &amp; Film Company<br><b>Year:</b> 1920 · <b>Runtime:</b> about 80 min</p><p class="credits">Collector Blu-ray edition proposed at $45, cap 100, threshold 25 paid preorders.</p></div></div>
-</div>
 <div class="card" onclick="play('media/body-and-soul-1925.mp4','Body and Soul','LGDA 014 · Film · 1925 · about 79 min · Oscar Micheaux')">
 <div class="thumb"><img src="posters/body-and-soul-1925.jpg" alt="Body and Soul" loading="lazy"><div class="play">▶</div></div>
 <div class="body"><p class="spine">LGDA 014</p><h3>Body and Soul</h3><p>An escaped convict poses as a reverend in a Georgia town and schemes to rob his congregation. Silent film.</p><p class="credits"><b>Writer / Director / Producer:</b> Oscar Micheaux<br><b>Cast:</b> Paul Robeson, Mercedes Gilbert, Julia Theresa Russell<br><b>Production:</b> Micheaux Film Corporation<br><b>Year:</b> 1925 · <b>Runtime:</b> about 79 min</p></div></div>
 </div>
+</div>
 
 <div class="row" id="series" data-cat="series documentary originals">
 <h2>Series — LGDA Archives</h2>
-<div class="rail" id="rail-series"></div>
+<div class="rail swipe" id="rail-series"></div>
 </div>
 
 <div class="row" id="archive" data-cat="archive films">
 <h2>From the Archive</h2>
-<div class="rail">
+<div class="rail swipe">
 <div class="card" onclick="play('media/within-our-gates-1920.mp4','Within Our Gates','LGDA 013 · Film · 1920 · about 80 min · Oscar Micheaux')"><div class="thumb"><img src="posters/within-our-gates-1920.jpg" alt="Within Our Gates" loading="lazy"><div class="play">▶</div></div><div class="body"><p class="spine">LGDA 013</p><h3>Within Our Gates</h3><p>1920 · Oscar Micheaux. Silent film, about 80 min.</p></div></div>
 <div class="card" onclick="play('media/body-and-soul-1925.mp4','Body and Soul','LGDA 014 · Film · 1925 · about 79 min · Oscar Micheaux')"><div class="thumb"><img src="posters/body-and-soul-1925.jpg" alt="Body and Soul" loading="lazy"><div class="play">▶</div></div><div class="body"><p class="spine">LGDA 014</p><h3>Body and Soul</h3><p>1925 · Oscar Micheaux. Silent film, about 79 min.</p></div></div>
 <div class="card"><div class="body"><p class="spine">LGDA 015 · Rights review</p><h3>Meshes of the Afternoon</h3><p>1943 · Maya Deren and Alexander Hammid. 14 min. Held pending documented rights determination.</p></div></div>
