@@ -1,106 +1,161 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The LGDA Film Channel — Film. Records. Archive.</title>
-<meta name="description" content="The LGDA Film Channel. The mini-series and the films, curated by LGDA. Watch free. Own the publication. Film. Records. Archive.">
+<title>LGDA</title>
+<meta name="description" content="LGDA. Films, series, archive. Watch here. Own the publication.">
 <style>
-*{box-sizing:border-box}body{background:#0A0A0A;color:#F3EDE3;font-family:Georgia,'Times New Roman',serif;margin:0;line-height:1.6}
-.wrap{max-width:900px;margin:0 auto;padding:72px 24px 120px}
-.mark{color:#B9974F;font-size:1.4rem;text-align:center}
-h1{text-align:center;font-weight:normal;letter-spacing:.3em;font-size:2rem;margin:.2em 0 0}
-.sub{text-align:center;letter-spacing:.25em;color:#999;font-size:.85rem;text-transform:uppercase}
-.lede{text-align:center;max-width:560px;margin:2em auto;color:#cfc9ba}
-.doors{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:2em 0}
-.doors a{border:1px solid #B9974F;color:#B9974F;padding:10px 18px;text-decoration:none;letter-spacing:.08em}
-.doors a:hover{background:#B9974F;color:#0A0A0A}
-.k{color:#B9974F;letter-spacing:.3em;font-size:.75rem;text-transform:uppercase;margin:0}
-h2{font-weight:normal;font-size:1.7rem;margin:.2em 0 .6em}
-section{border-top:1px solid #2a2a2a;padding:2.4em 0}
-.screen{position:relative;aspect-ratio:16/9;background:#000;border:1px solid #2a2a2a;margin:1.2em 0}
-.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;margin:1.4em 0}
-.card{border:1px solid #2a2a2a;padding:14px}
-.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid #1a1a1a}
-.card h3{font-weight:normal;font-size:1.15rem;margin:.7em 0 .2em}
-.card p{color:#cfc9ba;font-size:.92rem;margin:.3em 0}
-.card .meta{color:#888;font-size:.85rem}
-.card a{color:#B9974F;text-decoration:none}
-.stay{text-align:center}
-.stay p{max-width:560px;margin:.8em auto;color:#cfc9ba}
-.price{color:#B9974F;letter-spacing:.15em}
-.fine{color:#888;font-size:.85rem}
-nav{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;border-top:1px solid #2a2a2a;border-bottom:1px solid #2a2a2a;padding:14px 0;margin:2em 0;letter-spacing:.2em;font-size:.8rem;text-transform:uppercase}
-nav a{color:#F3EDE3;text-decoration:none}nav a:hover{color:#B9974F}
-.spine{color:#B9974F;letter-spacing:.25em;font-size:.72rem;text-transform:uppercase;margin:0}
-.symbol{width:54px;height:54px;border-radius:50%;background:#000;border:1px solid #B9974F;margin:0 auto;position:relative}
-.symbol:after{content:'';position:absolute;left:50%;top:6px;bottom:6px;width:1px;background:#B9974F}
-footer{text-align:center;color:#777;font-size:.85rem;margin-top:4em}
-footer a{color:#B9974F}
-</style></head><body><div class="wrap">
-<div class="symbol" aria-hidden="true"></div><h1>THE LGDA FILM CHANNEL</h1><p class="sub">Film · Records · Archive</p>
-<p class="lede">LGDA's own screen. The mini-series and the films, published by LGDA — the music is the score inside the film. Watch free. Own the publication.</p>
-<nav><a href="#series">Films</a><a href="#films">Archive Films</a><a href="#join">Channel</a><a href="#editions">Shop</a><a href="index.html">Records</a></nav>
-<div class="doors">
-<a href="#series">Watch the Series</a>
-<a href="#films">The Films</a>
-<a href="#editions">Collector Editions</a>
-<a href="https://buy.stripe.com/7sY4gB9UlbHRawq5RBbZe03">Join — $9.99/mo</a>
+*{box-sizing:border-box}body{background:#0A0A0A;color:#F3EDE3;font-family:Georgia,'Times New Roman',serif;margin:0;line-height:1.55}
+a{color:#B9974F;text-decoration:none}
+header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;gap:34px;padding:16px 4vw;background:linear-gradient(#0a0a0ae8,#0a0a0a00)}
+.logo{font-size:1.5rem;letter-spacing:.35em;color:#F3EDE3;display:flex;align-items:center;gap:12px}
+.symbol{width:30px;height:30px;border-radius:50%;background:#000;border:1px solid #B9974F;position:relative;flex:none}
+.symbol:after{content:'';position:absolute;left:50%;top:4px;bottom:4px;width:1px;background:#B9974F}
+nav{display:flex;gap:26px;letter-spacing:.18em;font-size:.78rem;text-transform:uppercase}
+nav a{color:#cfc9ba}nav a:hover{color:#B9974F}
+.join{margin-left:auto;border:1px solid #B9974F;padding:8px 16px;letter-spacing:.1em;font-size:.82rem}
+.join:hover{background:#B9974F;color:#0A0A0A}
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,#0a0a0ad9 0%,#0a0a0a55 55%,transparent),linear-gradient(transparent 55%,#0A0A0A)}
+.hero .inner{position:relative;padding:0 4vw 9vh;max-width:680px}
+.k{color:#B9974F;letter-spacing:.3em;font-size:.72rem;text-transform:uppercase;margin:0}
+.hero h1{font-weight:normal;font-size:clamp(2.4rem,6vw,4.2rem);margin:.15em 0;line-height:1.05}
+.hero p{color:#e6dfd0;max-width:520px}
+.btn{display:inline-block;border:1px solid #F3EDE3;color:#0A0A0A;background:#F3EDE3;padding:12px 26px;letter-spacing:.1em;cursor:pointer;font-family:inherit;font-size:1rem}
+.btn:hover{background:#B9974F;border-color:#B9974F}
+.btn.ghost{background:transparent;color:#F3EDE3;border-color:#777}
+.btn.ghost:hover{border-color:#B9974F;color:#B9974F;background:transparent}
+main{padding:0 4vw 90px;margin-top:-4vh;position:relative;z-index:2}
+.row{margin:44px 0}
+.row h2{font-weight:normal;font-size:1.45rem;margin:0 0 16px;letter-spacing:.04em}
+.rail{display:flex;gap:16px;overflow-x:auto;padding-bottom:12px;scrollbar-width:thin}
+.card{flex:0 0 300px;cursor:pointer;background:#111;border:1px solid #232323}
+.card:hover{border-color:#B9974F}
+.card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden}
+.card img{width:100%;height:100%;object-fit:cover;display:block}
+.card .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:2.2rem;color:#F3EDE3;text-shadow:0 2px 18px #000;opacity:0;transition:.2s}
+.card:hover .play{opacity:1}
+.card .body{padding:12px 14px}
+.spine{color:#B9974F;letter-spacing:.25em;font-size:.66rem;text-transform:uppercase;margin:0}
+.card h3{font-weight:normal;font-size:1.08rem;margin:.25em 0 .15em}
+.card p{color:#a99f8a;font-size:.88rem;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.shop .card{cursor:default;padding:18px}
+.shop .card h3{margin-top:0}
+.price{color:#B9974F;letter-spacing:.12em}
+section{border-top:1px solid #232323;padding:44px 0}
+.stay{text-align:center}.stay p{max-width:580px;margin:.8em auto;color:#cfc9ba}
+.fine{color:#888;font-size:.86rem}
+#player{position:fixed;inset:0;background:#000;z-index:100;display:none;flex-direction:column}
+#player.open{display:flex}
+#player .bar{display:flex;align-items:center;gap:20px;padding:14px 4vw}
+#player .bar h3{font-weight:normal;margin:0;font-size:1.15rem}
+#player .bar .spine{margin:0}
+#close{margin-left:auto;background:none;border:1px solid #555;color:#F3EDE3;padding:8px 18px;cursor:pointer;font-family:inherit;letter-spacing:.1em}
+#close:hover{border-color:#B9974F;color:#B9974F}
+#player video{flex:1;width:100%;min-height:0;background:#000}
+footer{text-align:center;color:#777;font-size:.86rem;padding:40px 4vw 70px;border-top:1px solid #232323}
+@media(max-width:640px){nav{display:none}.card{flex-basis:240px}}
+</style></head><body>
+<header>
+<a class="logo" href="channel.html"><span class="symbol"></span>LGDA</a>
+<nav><a href="#films">Films</a><a href="#series">Series</a><a href="#archive">Archive</a><a href="#shop">Shop</a></nav>
+<a class="join" href="https://buy.stripe.com/7sY4gB9UlbHRawq5RBbZe03">Join — $9.99/mo</a>
+</header>
+
+<div class="hero">
+<img class="bg" src="posters/grand-entrance.jpg" alt="">
+<div class="shade"></div>
+<div class="inner">
+<p class="k">LGDA Original Film · 2023</p>
+<h1>Grand Entrance</h1>
+<p>The short film. The score is Slator Blacc, inside the work — the record is what you take home.</p>
+<button class="btn" onclick="play('media/grand-entrance.mp4','Grand Entrance','LGDA 010 · Short Film · 2023 · 2:07')">▶&nbsp; Play</button>
+<a class="btn ghost" href="#shop">Collector Editions</a>
+</div>
 </div>
 
-<section id="series">
-<p class="k">Now Showing · The Mini-Series</p>
-<h2>LGDA Archives — Episodes One–Nine</h2>
-<p>Nine episode films. A decade of primary source — interviews, places, crowds — cut as oral history. The score lives inside each film; the record is what you take home.</p>
-<div class="screen"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLUJyprPgVV-w" title="LGDA Archives — Episodes One to Nine" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-<p class="fine">The series plays here, in order. Episode One also stands alone below.</p>
-<div class="grid">
-<div class="card"><img src="posters/episode-01.jpg" alt="Episode One poster" loading="lazy"><p class="spine">LGDA 001</p><h3>Episode One — 2017–2023</h3><p class="meta">The voice, in chronology.</p><p><a href="https://www.youtube.com/watch?v=wwwKoMk9vyo">Watch free</a></p></div>
-<div class="card"><img src="posters/episode-02.jpg" alt="Episode Two poster" loading="lazy"><p class="spine">LGDA 002</p><h3>Episode Two — Ownership</h3><p class="meta">“I own the label.”</p><p><a href="https://www.youtube.com/playlist?list=PLUJyprPgVV-w">Watch in the series</a></p></div>
-<div class="card"><img src="posters/episode-03.jpg" alt="Episode Three poster" loading="lazy"><p class="spine">LGDA 003</p><h3>Episode Three — Presence</h3><p class="meta">4:09 · new footage only.</p><p><a href="https://www.youtube.com/playlist?list=PLUJyprPgVV-w">Watch in the series</a></p></div>
-<div class="card"><img src="posters/episode-04.jpg" alt="Episode Four poster" loading="lazy"><p class="spine">LGDA 004</p><h3>Episode Four — West Side</h3><p class="meta">4:34 · score: Stone Mountain.</p><p><a href="https://www.youtube.com/playlist?list=PLUJyprPgVV-w">Watch in the series</a></p></div>
-<div class="card"><img src="posters/episode-05.jpg" alt="Episode Five poster" loading="lazy"><p class="spine">LGDA 005</p><h3>Episode Five — Stillness</h3><p class="meta">3:20 · score: Yellow Italy.</p><p><a href="https://www.youtube.com/playlist?list=PLUJyprPgVV-w">Watch in the series</a></p></div>
-<div class="card"><img src="posters/episode-06.jpg" alt="Episode Six poster" loading="lazy"><p class="spine">LGDA 006</p><h3>Episode Six — The Room He Built</h3><p class="meta">4:40 · score: One Of Us.</p><p><a href="https://www.youtube.com/playlist?list=PLUJyprPgVV-w">Watch in the series</a></p></div>
-<div class="card"><img src="posters/episode-07.jpg" alt="Episode Seven poster" loading="lazy"><p class="spine">LGDA 007</p><h3>Episode Seven — Phoenix</h3><p class="meta">4:51 · the sound of Arizona.</p><p><a href="https://www.youtube.com/playlist?list=PLUJyprPgVV-w">Watch in the series</a></p></div>
-<div class="card"><img src="posters/episode-08.jpg" alt="Episode Eight poster" loading="lazy"><p class="spine">LGDA 008</p><h3>Episode Eight — Disappearance and Return</h3><p class="meta">4:05 · in his own 2023 words.</p><p><a href="https://www.youtube.com/playlist?list=PLUJyprPgVV-w">Watch in the series</a></p></div>
-<div class="card"><img src="posters/episode-09.jpg" alt="Episode Nine poster" loading="lazy"><p class="spine">LGDA 009</p><h3>Episode Nine — The Voice</h3><p class="meta">4:11 · process.</p><p><a href="https://www.youtube.com/playlist?list=PLUJyprPgVV-w">Watch in the series</a></p></div>
+<main>
+<div class="row" id="series">
+<h2>LGDA Archives — The Series</h2>
+<div class="rail" id="rail-series"></div>
 </div>
-</section>
 
-<section id="films">
-<p class="k">The Films</p>
-<h2>Short films &amp; archive films</h2>
-<p>Published works from the archive. Each film carries its score; each record can be owned.</p>
-<div class="grid">
-<div class="card"><img src="posters/grand-entrance.jpg" alt="Grand Entrance film still" loading="lazy"><p class="spine">LGDA 010</p><h3>Grand Entrance</h3><p class="meta">Short film · 2023 · 2:07 · Founder Collection.</p><p>Screening link joins the channel as the public cut is accessioned. The score is ownable now.</p><p><a href="https://slatorblacc.bandcamp.com/track/grand-entrance">Own the score — $5.99</a></p></div>
-<div class="card"><p class="spine">LGDA 011</p><h3>3 PIECE</h3><p class="meta">Film · 2022 · 6:12 · shot + edited by MILKNOISE.</p><p><a href="https://www.youtube.com/watch?v=X9rAZVMoBC8">Watch free</a></p></div>
-<div class="card"><p class="spine">LGDA 012</p><h3>SMOKE BRAKE</h3><p class="meta">Film · 2019 · 27:38 · Slator Blacc &amp; Lord Ra, dir. Sal Zambrano.</p><p><a href="https://www.youtube.com/watch?v=4KZ5rJV92lw">Watch free</a></p></div>
-<div class="card"><p class="spine">LGDA 013</p><h3>Seigel Sweets</h3><p class="meta">Video · 2018 · 4:33.</p><p><a href="https://www.youtube.com/watch?v=8eTbIOKhJZI">Watch free</a></p></div>
+<div class="row" id="films">
+<h2>Films</h2>
+<div class="rail">
+<div class="card" onclick="play('media/grand-entrance.mp4','Grand Entrance','LGDA 010 · Short Film · 2023 · 2:07')">
+<div class="thumb"><img src="posters/grand-entrance.jpg" alt="Grand Entrance"><div class="play">▶</div></div>
+<div class="body"><p class="spine">LGDA 010</p><h3>Grand Entrance</h3><p>Short film · 2023 · 2:07 · Founder Collection</p></div>
 </div>
-<p class="fine">More archive films accession as rights and provenance are confirmed. Nothing is listed here that LGDA cannot stand behind.</p>
-</section>
+</div>
+</div>
+
+<div class="row" id="archive">
+<h2>From the Archive</h2>
+<div class="rail" id="rail-archive"></div>
+<p class="fine">Archive films accession as rights and provenance are confirmed. Nothing streams here that LGDA cannot stand behind.</p>
+</div>
 
 <section class="stay" id="join">
-<p class="k">The Channel · Subscription</p>
-<h2>Stay with the channel.</h2>
-<p>The LGDA Film Channel membership is LGDA's recurring publication: curated films and episodes each month, early screenings of new publications, archive access, and first access to collector editions before caps open.</p>
+<p class="k">Subscription</p>
+<h2 style="font-weight:normal;font-size:1.7rem;margin:.2em 0">Stay with LGDA.</h2>
+<p>Curated films and episodes each month, early screenings of new publications, archive access, and first access to collector editions before caps open.</p>
 <p>Honest terms: the films above stream free for everyone today. Membership is support, early screenings, and archive access delivered by email through Archive Notices while the gated member library is built — no locked vault is being sold before it exists.</p>
 <p class="price">$9.99 / MONTH</p>
-<div class="doors"><a href="https://buy.stripe.com/7sY4gB9UlbHRawq5RBbZe03">Join the Film Channel — Listener Membership</a></div>
+<a class="btn" href="https://buy.stripe.com/7sY4gB9UlbHRawq5RBbZe03">Join LGDA</a>
 <p class="fine">Cancel anytime through Stripe. Films and records you own stay yours either way.</p>
 </section>
 
-<section id="editions">
+<section id="shop">
 <p class="k">Shop · Collector Editions · Physical Media</p>
-<h2>The publication, as an object.</h2>
-<p>Numbered, capped, threshold pre-order, no repress. Full refund if a threshold is missed. Shipping is charged at fulfillment, not added at checkout.</p>
-<div class="grid">
-<div class="card"><h3>Publication 001 — 75 Maryvale's, Edition 01 Cassette</h3><p class="meta">Numbered cassette · cap 50 · threshold 20.</p><p>The film edition object: chapter, score, and archive.</p><p><a href="https://buy.stripe.com/5kQ14p9UlbHR482bbVbZe05">Pre-order — $25</a> · <a href="edition.html">Edition notes</a></p></div>
-<div class="card"><h3>Publication 001 — 75 Maryvale's, Lathe-Cut Vinyl</h3><p class="meta">Numbered lathe-cut vinyl · cap 25 · threshold 10.</p><p>A quieter cut, more surface noise. An artifact, described as one.</p><p><a href="https://buy.stripe.com/3cI5kFeaBh2bdIC7ZJbZe06">Pre-order — $85</a> · <a href="edition.html">Edition notes</a></p></div>
-<div class="card"><h3>The LGDA Archive, Volume One</h3><p class="meta">Bound volume · cap 100 · threshold 25.</p><p>The archive, in print. Volumes accumulate history.</p><p><a href="https://buy.stripe.com/4gMbJ37Md4fp1ZU1BlbZe07">Pre-order — $75</a> · <a href="archive-book.html">Volume notes</a></p></div>
-<div class="card"><h3>Episode &amp; Film Editions</h3><p class="meta">Proposed — not yet for sale.</p><p>Numbered physical editions of the episode films and short films, score and archive included, threshold pre-order like Publication 001. Announced through Archive Notices when a spec and price are locked.</p><p><a href="index.html#list">Archive Notices</a></p></div>
+<h2 style="font-weight:normal;font-size:1.7rem;margin:.2em 0 .4em">The publication, as an object.</h2>
+<p style="color:#cfc9ba">Numbered, capped, threshold pre-order, no repress. Full refund if a threshold is missed. Shipping is charged at fulfillment, not added at checkout.</p>
+<div class="grid shop">
+<div class="card"><h3>Publication 001 — 75 Maryvale's, Edition 01 Cassette</h3><p>Numbered cassette · cap 50 · threshold 20. The film edition object: chapter, score, and archive.</p><p class="price">$25</p><p><a href="https://buy.stripe.com/5kQ14p9UlbHR482bbVbZe05">Pre-order</a> · <a href="edition.html">Edition notes</a></p></div>
+<div class="card"><h3>Publication 001 — 75 Maryvale's, Lathe-Cut Vinyl</h3><p>Numbered lathe-cut vinyl · cap 25 · threshold 10. A quieter cut, more surface noise. An artifact, described as one.</p><p class="price">$85</p><p><a href="https://buy.stripe.com/3cI5kFeaBh2bdIC7ZJbZe06">Pre-order</a> · <a href="edition.html">Edition notes</a></p></div>
+<div class="card"><h3>The LGDA Archive, Volume One</h3><p>Bound volume · cap 100 · threshold 25. The archive, in print. Volumes accumulate history.</p><p class="price">$75</p><p><a href="https://buy.stripe.com/4gMbJ37Md4fp1ZU1BlbZe07">Pre-order</a> · <a href="archive-book.html">Volume notes</a></p></div>
+<div class="card"><h3>Episode &amp; Film Editions</h3><p>Proposed — not yet for sale. Numbered physical editions of the episode films and short films, score and archive included, threshold pre-order like Publication 001. Announced through Archive Notices when a spec and price are locked.</p><p><a href="index.html#list">Archive Notices</a></p></div>
 </div>
 </section>
+</main>
 
 <footer>
 <p><a href="index.html">LGDA Records — hear the score, own the chapters</a></p>
 <p>Music by Slator Blacc, licensed by LGDA Technologies, Phoenix, Arizona. Film. Records. Archive.</p>
-</footer></div></body></html>
+</footer>
+
+<div id="player">
+<div class="bar"><span class="symbol"></span><div><p class="spine" id="p-meta"></p><h3 id="p-title"></h3></div><button id="close" onclick="stop()">✕ Close</button></div>
+<video id="video" controls playsinline preload="metadata"></video>
+</div>
+
+<script>
+var EP=[
+['001','Episode One — 2017–2023','3:52 · the voice, in chronology','episode-01'],
+['002','Episode Two — Ownership','4:05 · “I own the label.”','episode-02'],
+['003','Episode Three — Presence','4:09 · new footage only','episode-03'],
+['004','Episode Four — West Side','4:34 · score: Stone Mountain','episode-04'],
+['005','Episode Five — Stillness','3:20 · score: Yellow Italy','episode-05'],
+['006','Episode Six — The Room He Built','4:40 · score: One Of Us','episode-06'],
+['007','Episode Seven — Phoenix','4:51 · the sound of Arizona','episode-07'],
+['008','Episode Eight — Disappearance and Return','4:05 · in his own 2023 words','episode-08'],
+['009','Episode Nine — The Voice','4:11 · process','episode-09']
+];
+function card(e){
+ return '<div class="card" onclick="play(\'media/'+e[3]+'.mp4\',\''+e[1].replace(/'/g,"\\'")+'\',\'LGDA '+e[0]+' · '+e[2].replace(/'/g,"\\'")+'\')">'
+ +'<div class="thumb"><img src="posters/'+e[3]+'.jpg" alt="'+e[1]+'" loading="lazy"><div class="play">▶</div></div>'
+ +'<div class="body"><p class="spine">LGDA '+e[0]+'</p><h3>'+e[1]+'</h3><p>'+e[2]+'</p></div></div>';
+}
+document.getElementById('rail-series').innerHTML=EP.map(card).join('');
+document.getElementById('rail-archive').innerHTML=EP.slice(0,3).map(card).join('');
+var P=document.getElementById('player'),V=document.getElementById('video');
+function play(src,title,meta){
+ document.getElementById('p-title').textContent=title;
+ document.getElementById('p-meta').textContent=meta;
+ V.src=src; P.classList.add('open'); document.body.style.overflow='hidden';
+ V.play();
+}
+function stop(){ V.pause(); V.removeAttribute('src'); V.load(); P.classList.remove('open'); document.body.style.overflow=''; }
+document.addEventListener('keydown',function(e){ if(e.key==='Escape') stop(); });
+</script>
+</body></html>
