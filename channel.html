@@ -70,7 +70,7 @@ footer{text-align:center;color:#777;font-size:.86rem;padding:40px 4vw 70px;borde
 <div class="inner">
 <p class="k" id="hero-k">LGDA · Films published by the house</p>
 <h1 id="hero-title">Grand Entrance</h1>
-<p id="hero-desc">A short film. A man wakes, sits at a desk, and works. Music by Slator Blacc.</p><p class="credits" id="hero-credits"><b>Writer / Director:</b> Not credited in LGDA records<br><b>Music:</b> Slator Blacc · <b>Year:</b> 2023 · <b>Runtime:</b> 2:07</p>
+<p id="hero-desc">A short film. A man wakes, sits at a desk, and works. Music by Slator Blacc.</p><p class="credits" id="hero-credits"><b>Director:</b> Tahmire Solhee Robinson<br><b>Writer:</b> Tahmire Solhee Robinson<br><b>Producer:</b> Live Great Die Awesome Films<br><b>Cast:</b> Slator Blacc<br><b>Year:</b> 2023 · <b>Runtime:</b> 2:07</p>
 <button class="btn" id="hero-play" onclick="playHero()">▶&nbsp; Play</button>
 <a class="btn ghost" href="#shop">Collector Editions</a>
 </div>
@@ -82,7 +82,7 @@ footer{text-align:center;color:#777;font-size:.86rem;padding:40px 4vw 70px;borde
 <div class="rail">
 <div class="card" onclick="play('media/grand-entrance.mp4','Grand Entrance','LGDA 010 · Short Film · 2023 · 2:07')">
 <div class="thumb"><img src="posters/grand-entrance.jpg" alt="Grand Entrance"><div class="play">▶</div></div>
-<div class="body"><p class="spine">LGDA 010</p><h3>Grand Entrance</h3><p>A short film. A man wakes, sits at a desk, and works.</p><p class="credits"><b>Writer / Director:</b> Not credited in LGDA records<br><b>Music:</b> Slator Blacc<br><b>Year:</b> 2023 · <b>Runtime:</b> 2:07</p></div>
+<div class="body"><p class="spine">LGDA 010</p><h3>Grand Entrance</h3><p>A short film. A man wakes, sits at a desk, and works.</p><p class="credits"><b>Director:</b> Tahmire Solhee Robinson<br><b>Writer:</b> Tahmire Solhee Robinson<br><b>Producer:</b> Live Great Die Awesome Films<br><b>Cast:</b> Slator Blacc<br><b>Year:</b> 2023 · <b>Runtime:</b> 2:07</p></div>
 </div>
 </div>
 <div class="card" onclick="play('media/detour-1945.mp4','Detour','LGDA 011 · Film · 1945 · 68 min · Edgar G. Ulmer')">
@@ -180,7 +180,7 @@ function card(e){
 document.getElementById('rail-series').innerHTML=EP.map(card).join('');
 
 var HERO=[
-{bg:'posters/grand-entrance.jpg',k:'LGDA 010 · Short Film · 2023',t:'Grand Entrance',d:'A short film. A man wakes, sits at a desk, and works. Music by Slator Blacc.',c:'<b>Writer / Director:</b> Not credited in LGDA records<br><b>Music:</b> Slator Blacc · <b>Year:</b> 2023 · <b>Runtime:</b> 2:07',src:'media/grand-entrance.mp4',meta:'LGDA 010 · Short Film · 2023 · 2:07'},
+{bg:'posters/grand-entrance.jpg',k:'LGDA 010 · Short Film · 2023',t:'Grand Entrance',d:'A short film. A man wakes, sits at a desk, and works. Music by Slator Blacc.',c:'<b>Director:</b> Tahmire Solhee Robinson<br><b>Writer:</b> Tahmire Solhee Robinson<br><b>Producer:</b> Live Great Die Awesome Films<br><b>Cast:</b> Slator Blacc<br><b>Year:</b> 2023 · <b>Runtime:</b> 2:07',src:'media/grand-entrance.mp4',meta:'LGDA 010 · Short Film · 2023 · 2:07'},
 {bg:'posters/detour-1945.jpg',k:'LGDA 011 · Film · 1945',t:'Detour',d:'A pianist hitchhiking to California picks up a dead man\'s car and identity, then picks up a woman who knows it.',c:'<b>Director:</b> Edgar G. Ulmer<br><b>Writer:</b> Martin Goldsmith<br><b>Producer:</b> Leon Fromkess<br><b>Year:</b> 1945 · <b>Runtime:</b> 68 min',src:'media/detour-1945.mp4',meta:'LGDA 011 · Film · 1945 · 68 min'},
 {bg:'posters/the-hitch-hiker-1953.jpg',k:'LGDA 012 · Film · 1953',t:'The Hitch-Hiker',d:'Two friends driving to Mexico pick up a hitchhiker who takes them hostage at gunpoint.',c:'<b>Director:</b> Ida Lupino<br><b>Writers:</b> Ida Lupino, Collier Young<br><b>Producer:</b> Collier Young<br><b>Year:</b> 1953 · <b>Runtime:</b> 71 min',src:'media/the-hitch-hiker-1953.mp4',meta:'LGDA 012 · Film · 1953 · 71 min'}
 ];
