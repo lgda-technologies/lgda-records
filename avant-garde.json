@@ -1,7 +1,7 @@
 {
   "collection": "LGDA Avant-Garde / Documentary / Early Series",
   "prepared": "2026-12-17",
-  "status": "ready-to-integrate data; no title playable until PD transfer sourced, added score/restoration stripped, encoded, and channel.html integration done by owning task",
+  "status": "8 titles playable silent in channel.html (LGDA 016-023); 15 verified coming; holds unchanged",
   "rights_note": "US public domain only unless noted. Silent presentation or new LGDA score. Avoid restoration/colorized/boutique masters.",
   "films": [
     {
@@ -21,14 +21,16 @@
       "title": "The Cabinet of Dr. Caligari",
       "year": 1920,
       "country": "Germany",
-      "runtime_min": 75,
+      "runtime_min": 51,
       "credits": "Director: Robert Wiene; Writers: Hans Janowitz, Carl Mayer",
       "category": "horror",
-      "status": "coming",
+      "status": "playable",
       "rights_basis": "Published 1920; pre-1931 US public domain",
-      "source": "https://publicdomainmovie.org/public-domain-horror-movies-guide/",
+      "source": "https://archive.org/details/DasKabinettdesDoktorCaligariTheCabinetofDrCaligari",
       "note": "Runtime varies by print; silent",
-      "card_label": "Coming to the service"
+      "card_label": "Watch free · silent presentation, added score stripped",
+      "media": "media/the-cabinet-of-dr-caligari-1920.mp4",
+      "poster": "posters/the-cabinet-of-dr-caligari-1920.jpg"
     },
     {
       "title": "The Golem",
@@ -76,24 +78,28 @@
       "runtime_min": 105,
       "credits": "Writer/Director: Benjamin Christensen",
       "category": "documentary",
-      "status": "coming",
+      "status": "playable",
       "rights_basis": "Published 1922; US public domain by age incl. URAA analysis",
-      "source": "https://rightsatlas.net/blog/is-haxan-public-domain/",
+      "source": "https://archive.org/details/Haxan_201510",
       "note": "Strip added score; advisory for reenactment imagery",
-      "card_label": "Coming to the service"
+      "card_label": "Watch free · silent presentation, added score stripped",
+      "media": "media/haxan-1922.mp4",
+      "poster": "posters/haxan-1922.jpg"
     },
     {
       "title": "Nosferatu",
       "year": 1922,
       "country": "Germany",
-      "runtime_min": 94,
+      "runtime_min": 92,
       "credits": "Director: F. W. Murnau; Writer: Henrik Galeen",
       "category": "horror",
-      "status": "coming",
+      "status": "playable",
       "rights_basis": "Published 1922; US public domain, term expired 2017",
-      "source": "https://starlitetv.com/free/is-nosferatu-public-domain",
+      "source": "https://archive.org/details/Nosferatu1922_58",
       "note": "US only; silent PD transfer",
-      "card_label": "Coming to the service"
+      "card_label": "Watch free · silent presentation, added score stripped",
+      "media": "media/nosferatu-1922.mp4",
+      "poster": "posters/nosferatu-1922.jpg"
     },
     {
       "title": "Nanook of the North",
@@ -115,11 +121,13 @@
       "runtime_min": 12,
       "credits": "Directors: Fernand Léger, Dudley Murphy; Camera: Murphy, Man Ray",
       "category": "avant-garde",
-      "status": "coming",
+      "status": "playable",
       "rights_basis": "Published 1924; pre-1931 US public domain",
-      "source": "https://archive.org/details/BalletMecanique_1924_Man_Ray_Fernand_Leger_Dudley_Murphy_DADA_Visual_Poetry",
+      "source": "https://archive.org/details/BalletMcanique",
       "note": "Strip added soundtracks; silent/new score",
-      "card_label": "Coming to the service"
+      "card_label": "Watch free · silent presentation, added score stripped",
+      "media": "media/ballet-mecanique-1924.mp4",
+      "poster": "posters/ballet-mecanique-1924.jpg"
     },
     {
       "title": "Entr'acte",
@@ -151,27 +159,31 @@
       "title": "Faust",
       "year": 1926,
       "country": "Germany",
-      "runtime_min": 107,
+      "runtime_min": 116,
       "credits": "Director: F. W. Murnau; Writer: Hans Kyser",
       "category": "horror",
-      "status": "coming",
+      "status": "playable",
       "rights_basis": "Published 1926; pre-1931 US public domain",
-      "source": "https://cinearchive.es/en/cinema/decada/1920",
+      "source": "https://archive.org/details/FaustF.W.MurnauSilentFilm",
       "note": "Avoid UFA/FWMS restoration master; silent",
-      "card_label": "Coming to the service"
+      "card_label": "Watch free · silent presentation, added score stripped",
+      "media": "media/faust-1926.mp4",
+      "poster": "posters/faust-1926.jpg"
     },
     {
       "title": "A Page of Madness",
       "year": 1926,
       "country": "Japan",
-      "runtime_min": 70,
+      "runtime_min": 59,
       "credits": "Director: Teinosuke Kinugasa; Story: Yasunari Kawabata",
       "category": "horror",
-      "status": "coming",
+      "status": "playable",
       "rights_basis": "Published 1926; US public domain; Commons PD Japan basis",
-      "source": "https://archive.org/details/a.-page.-of.-madness.-1926",
+      "source": "https://archive.org/details/APageOfMadness_201901",
       "note": "No colorized/new restoration; strip soundtrack",
-      "card_label": "Coming to the service"
+      "card_label": "Watch free · silent presentation, added score stripped",
+      "media": "media/a-page-of-madness-1926.mp4",
+      "poster": "posters/a-page-of-madness-1926.jpg"
     },
     {
       "title": "Chang: A Drama of the Wilderness",
@@ -229,27 +241,31 @@
       "title": "Man with a Movie Camera",
       "year": 1929,
       "country": "USSR/Ukraine",
-      "runtime_min": 68,
+      "runtime_min": 67,
       "credits": "Director: Dziga Vertov; Camera: Mikhail Kaufman; Editor: Elizaveta Svilova",
       "category": "documentary",
-      "status": "coming",
+      "status": "playable",
       "rights_basis": "Published 1929; Commons: public domain in Russia and USA",
-      "source": "https://commons.wikimedia.org/wiki/File:Man_with_a_Movie_Camera_(1929)_by_Dziga_Vertov.webm",
+      "source": "https://archive.org/details/ChelovekskinoapparatomManWithAMovieCamera",
       "note": "Do not use BFI restoration master/modern score",
-      "card_label": "Coming to the service"
+      "card_label": "Watch free · silent presentation, added score stripped",
+      "media": "media/man-with-a-movie-camera-1929.mp4",
+      "poster": "posters/man-with-a-movie-camera-1929.jpg"
     },
     {
       "title": "Un Chien Andalou",
       "year": 1929,
       "country": "France",
-      "runtime_min": 16,
+      "runtime_min": 21,
       "credits": "Director: Luis Buñuel; Writers: Luis Buñuel, Salvador Dalí",
       "category": "avant-garde",
-      "status": "coming",
+      "status": "playable",
       "rights_basis": "Published 1929; entered US public domain 2025-01-01; still copyrighted in Spain",
-      "source": "https://retroclips.org/about.html",
+      "source": "https://archive.org/details/UnChienAndalou1929_201807",
       "note": "US only; silent version; graphic imagery advisory",
-      "card_label": "Coming to the service"
+      "card_label": "Watch free · silent presentation, added score stripped",
+      "media": "media/un-chien-andalou-1929.mp4",
+      "poster": "posters/un-chien-andalou-1929.jpg"
     },
     {
       "title": "Drifters",
