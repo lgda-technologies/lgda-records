@@ -38,6 +38,8 @@ main{padding:0 4vw 90px;margin-top:-4vh;position:relative;z-index:2}
 .spine{color:#B9974F;letter-spacing:.25em;font-size:.66rem;text-transform:uppercase;margin:0}
 .card h3{font-weight:normal;font-size:1.08rem;margin:.25em 0 .15em}
 .card p{color:#a99f8a;font-size:.88rem;margin:0}
+.credits{color:#8a8171;font-size:.78rem;margin-top:8px;line-height:1.5}
+.credits b{color:#cfc9ba;font-weight:normal}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
 .shop .card{cursor:default;padding:18px}
 .shop .card h3{margin-top:0}
@@ -63,79 +65,88 @@ footer{text-align:center;color:#777;font-size:.86rem;padding:40px 4vw 70px;borde
 </header>
 
 <div class="hero">
-<img class="bg" src="posters/grand-entrance.jpg" alt="">
+<img class="bg" id="hero-bg" src="posters/grand-entrance.jpg" alt="">
 <div class="shade"></div>
 <div class="inner">
-<p class="k">LGDA Original Film · 2023</p>
-<h1>Grand Entrance</h1>
-<p>The short film. The score is Slator Blacc, inside the work — the record is what you take home.</p>
-<button class="btn" onclick="play('media/grand-entrance.mp4','Grand Entrance','LGDA 010 · Short Film · 2023 · 2:07')">▶&nbsp; Play</button>
+<p class="k" id="hero-k">LGDA · Films published by the house</p>
+<h1 id="hero-title">Grand Entrance</h1>
+<p id="hero-desc">A short film. A man wakes, sits at a desk, and works. Music by Slator Blacc.</p><p class="credits" id="hero-credits"><b>Writer / Director:</b> Not credited in LGDA records<br><b>Music:</b> Slator Blacc · <b>Year:</b> 2023 · <b>Runtime:</b> 2:07</p>
+<button class="btn" id="hero-play" onclick="playHero()">▶&nbsp; Play</button>
 <a class="btn ghost" href="#shop">Collector Editions</a>
 </div>
 </div>
 
 <main>
-<div class="row" id="series">
-<h2>LGDA Archives — The Series</h2>
-<div class="rail" id="rail-series"></div>
-</div>
-
 <div class="row" id="films">
 <h2>Films</h2>
 <div class="rail">
 <div class="card" onclick="play('media/grand-entrance.mp4','Grand Entrance','LGDA 010 · Short Film · 2023 · 2:07')">
 <div class="thumb"><img src="posters/grand-entrance.jpg" alt="Grand Entrance"><div class="play">▶</div></div>
-<div class="body"><p class="spine">LGDA 010</p><h3>Grand Entrance</h3><p>Short film · 2023 · 2:07 · Founder Collection</p></div>
+<div class="body"><p class="spine">LGDA 010</p><h3>Grand Entrance</h3><p>A short film. A man wakes, sits at a desk, and works.</p><p class="credits"><b>Writer / Director:</b> Not credited in LGDA records<br><b>Music:</b> Slator Blacc<br><b>Year:</b> 2023 · <b>Runtime:</b> 2:07</p></div>
 </div>
+</div>
+<div class="card" onclick="play('media/detour-1945.mp4','Detour','LGDA 011 · Film · 1945 · 68 min · Edgar G. Ulmer')">
+<div class="thumb"><img src="posters/detour-1945.jpg" alt="Detour" loading="lazy"><div class="play">▶</div></div>
+<div class="body"><p class="spine">LGDA 011</p><h3>Detour</h3><p>A pianist hitchhiking to California picks up a dead man's car and identity, then picks up a woman who knows it.</p><p class="credits"><b>Director:</b> Edgar G. Ulmer<br><b>Writer:</b> Martin Goldsmith<br><b>Producer:</b> Leon Fromkess<br><b>Cast:</b> Tom Neal, Ann Savage<br><b>Year:</b> 1945 · <b>Runtime:</b> 68 min</p></div>
+</div>
+<div class="card" onclick="play('media/the-hitch-hiker-1953.mp4','The Hitch-Hiker','LGDA 012 · Film · 1953 · 71 min')">
+<div class="thumb"><img src="posters/the-hitch-hiker-1953.jpg" alt="The Hitch-Hiker" loading="lazy"><div class="play">▶</div></div>
+<div class="body"><p class="spine">LGDA 012</p><h3>The Hitch-Hiker</h3><p>Two friends driving to Mexico pick up a hitchhiker who takes them hostage at gunpoint.</p><p class="credits"><b>Director:</b> Ida Lupino<br><b>Writers:</b> Ida Lupino, Collier Young<br><b>Producer:</b> Collier Young<br><b>Cast:</b> Edmond O'Brien, Frank Lovejoy, William Talman<br><b>Year:</b> 1953 · <b>Runtime:</b> 71 min</p></div>
 </div>
 </div>
 
 <div class="row" id="publications">
-<h2>Publications</h2>
+<h2>Coming Publications</h2>
 <div class="rail">
-<div class="card" onclick="play('media/detour-1945.mp4','Detour','LGDA 011 · Film · 1945 · 68 min · Edgar G. Ulmer')">
-<div class="thumb"><img src="posters/detour-1945.jpg" alt="Detour" loading="lazy"><div class="play">▶</div></div>
-<div class="body"><p class="spine">LGDA 011</p><h3>Detour</h3><p>Film · 1945 · 68 min · Edgar G. Ulmer · score pairing: Noir, inside the edition</p></div>
+<div class="card"><div class="body"><p class="spine">LGDA 013 · Coming to the service</p><h3>Within Our Gates</h3><p>A teacher travels north to raise money for a school for Black children in the South. Silent film. Contains racist violence.</p><p class="credits"><b>Writer / Director / Producer:</b> Oscar Micheaux<br><b>Cast:</b> Evelyn Preer, Floy Clements, Charles D. Lucas<br><b>Production:</b> Micheaux Book &amp; Film Company<br><b>Year:</b> 1920 · <b>Runtime:</b> about 80 min</p><p class="credits">Collector Blu-ray edition proposed at $45, cap 100, threshold 25 paid preorders.</p></div></div>
 </div>
-<div class="card"><div class="body"><p class="spine">LGDA 013 · Coming to the service</p><h3>Within Our Gates</h3><p>Film · 1920 · Oscar Micheaux. First complete LGDA publication: free stream, collector Blu-ray edition proposed $45, cap 100, threshold 25 paid preorders. Founding Collectors hold first access.</p></div></div>
+<div class="card"><div class="body"><p class="spine">LGDA 014 · Coming to the service</p><h3>Body and Soul</h3><p>An escaped convict poses as a reverend in a Georgia town and schemes to rob his congregation. Silent film.</p><p class="credits"><b>Writer / Director / Producer:</b> Oscar Micheaux<br><b>Cast:</b> Paul Robeson, Mercedes Gilbert, Julia Theresa Russell<br><b>Production:</b> Micheaux Film Corporation<br><b>Year:</b> 1925 · <b>Runtime:</b> about 79 min</p></div></div>
 </div>
+
+<div class="row" id="series">
+<h2>Series — LGDA Archives</h2>
+<div class="rail" id="rail-series"></div>
 </div>
 
 <div class="row" id="archive">
 <h2>From the Archive</h2>
-<div class="rail" id="rail-archive"></div>
-<p class="fine">Archive films accession as rights and provenance are confirmed. Nothing streams here that LGDA cannot stand behind.</p>
+<div class="rail">
+<div class="card"><div class="body"><p class="spine">LGDA 013</p><h3>Within Our Gates</h3><p>1920 · Oscar Micheaux. Silent film, about 80 min. Coming to the service.</p></div></div>
+<div class="card"><div class="body"><p class="spine">LGDA 014</p><h3>Body and Soul</h3><p>1925 · Oscar Micheaux. Silent film, about 79 min. Coming to the service.</p></div></div>
+<div class="card"><div class="body"><p class="spine">LGDA 015 · Rights review</p><h3>Meshes of the Afternoon</h3><p>1943 · Maya Deren and Alexander Hammid. 14 min. Held pending documented rights determination.</p></div></div>
+</div>
+<p class="fine">Archive films are added after rights and source are confirmed.</p>
 </div>
 
 <section class="stay" id="join">
 <p class="k">Subscription</p>
 <h2 style="font-weight:normal;font-size:1.7rem;margin:.2em 0">Stay with LGDA.</h2>
-<p>Curated films and episodes each month, early screenings of new publications, archive access, and first access to collector editions before caps open.</p>
-<p>Honest terms: the films above stream free for everyone today. Membership is support, early screenings, and archive access delivered by email through Archive Notices while the gated member library is built — no locked vault is being sold before it exists.</p>
+<p>Members get early screenings of new films, archive access, and first access to collector editions.</p>
+<p>The films above stream free. Membership is paid support, early screenings, and archive access by email while the member library is built.</p>
 <p class="price">$9.99 / MONTH</p>
 <a class="btn" href="https://buy.stripe.com/7sY4gB9UlbHRawq5RBbZe03">Join LGDA</a>
 <p class="fine">Cancel anytime through Stripe. Films and physical editions you own stay yours either way.</p>
 <h3 style="font-weight:normal;font-size:1.25rem;margin:1.4em 0 .2em">Founding Collectors — first 100</h3>
-<p>The first 100 members and Archive Notices subscribers are Founding Collectors: a founding number held in the LGDA record, first access to every collector edition before caps open, and the Within Our Gates founding edition price held at its proposed $45 when preorders open. No discount code, no fake scarcity — the cap is 100 because the record starts somewhere, and it starts with the people who were here first.</p>
+<p>The first 100 members and Archive Notices subscribers get a founding number, first access to collector editions, and the Within Our Gates edition at its proposed $45 price when preorders open.</p>
 <p><a class="btn ghost" href="index.html#list">Claim a founding number — Archive Notices</a></p>
 </section>
 
 <section id="shop">
 <p class="k">Shop · Collector Editions · Physical Media</p>
-<h2 style="font-weight:normal;font-size:1.7rem;margin:.2em 0 .4em">The publication, as an object.</h2>
+<h2 style="font-weight:normal;font-size:1.7rem;margin:.2em 0 .4em">Physical editions.</h2>
 <p style="color:#cfc9ba">Numbered, capped, threshold pre-order, no repress. Full refund if a threshold is missed. Shipping is charged at fulfillment, not added at checkout.</p>
 <div class="grid shop">
-<div class="card"><h3>Publication 001 — 75 Maryvale's, Edition 01 Cassette</h3><p>Numbered cassette · cap 50 · threshold 20. The film edition object: chapter, score, and archive.</p><p class="price">$25</p><p><a href="https://buy.stripe.com/5kQ14p9UlbHR482bbVbZe05">Pre-order</a> · <a href="edition.html">Edition notes</a></p></div>
-<div class="card"><h3>Publication 001 — 75 Maryvale's, Lathe-Cut Vinyl</h3><p>Numbered lathe-cut vinyl · cap 25 · threshold 10. A quieter cut, more surface noise. An artifact, described as one.</p><p class="price">$85</p><p><a href="https://buy.stripe.com/3cI5kFeaBh2bdIC7ZJbZe06">Pre-order</a> · <a href="edition.html">Edition notes</a></p></div>
-<div class="card"><h3>The LGDA Archive, Volume One</h3><p>Bound volume · cap 100 · threshold 25. The archive, in print. Volumes accumulate history.</p><p class="price">$75</p><p><a href="https://buy.stripe.com/4gMbJ37Md4fp1ZU1BlbZe07">Pre-order</a> · <a href="archive-book.html">Volume notes</a></p></div>
-<div class="card"><h3>Episode &amp; Film Editions</h3><p>Proposed — not yet for sale. Numbered physical editions of the episode films and short films, score and archive included, threshold pre-order like Publication 001. Announced through Archive Notices when a spec and price are locked.</p><p><a href="index.html#list">Archive Notices</a></p></div>
+<div class="card"><h3>Publication 001 — 75 Maryvale's, Edition 01 Cassette</h3><p>Numbered cassette. Cap 50, threshold 20 preorders. Music by Slator Blacc.</p><p class="price">$25</p><p><a href="https://buy.stripe.com/5kQ14p9UlbHR482bbVbZe05">Pre-order</a> · <a href="edition.html">Edition notes</a></p></div>
+<div class="card"><h3>Publication 001 — 75 Maryvale's, Lathe-Cut Vinyl</h3><p>Numbered lathe-cut vinyl. Cap 25, threshold 10 preorders. Lathe cuts have more surface noise than pressed vinyl. Music by Slator Blacc.</p><p class="price">$85</p><p><a href="https://buy.stripe.com/3cI5kFeaBh2bdIC7ZJbZe06">Pre-order</a> · <a href="edition.html">Edition notes</a></p></div>
+<div class="card"><h3>The LGDA Archive, Volume One</h3><p>Bound book. Cap 100, threshold 25 preorders.</p><p class="price">$75</p><p><a href="https://buy.stripe.com/4gMbJ37Md4fp1ZU1BlbZe07">Pre-order</a> · <a href="archive-book.html">Volume notes</a></p></div>
+<div class="card"><h3>Episode &amp; Film Editions</h3><p>Not yet for sale. Numbered physical editions of the episodes and short films, with music and archive material included. Announced through Archive Notices when format and price are set.</p><p><a href="index.html#list">Archive Notices</a></p></div>
 </div>
 </section>
 </main>
 
 <footer>
 <p><a href="index.html">LGDA</a> · <a href="submissions.html">Publish with LGDA</a></p>
-<p>LGDA Technologies, Phoenix, Arizona. Films stream here. Music is the score inside the film; physical editions are what you own. Score credit: Slator Blacc.</p>
+<p>LGDA Technologies, Phoenix, Arizona.</p>
 </footer>
 
 <div id="player">
@@ -145,23 +156,34 @@ footer{text-align:center;color:#777;font-size:.86rem;padding:40px 4vw 70px;borde
 
 <script>
 var EP=[
-['001','Episode One — 2017–2023','3:52 · the voice, in chronology','episode-01'],
-['002','Episode Two — Ownership','4:05 · “I own the label.”','episode-02'],
-['003','Episode Three — Presence','4:09 · new footage only','episode-03'],
-['004','Episode Four — West Side','4:34 · score: Stone Mountain','episode-04'],
-['005','Episode Five — Stillness','3:20 · score: Yellow Italy','episode-05'],
-['006','Episode Six — The Room He Built','4:40 · score: One Of Us','episode-06'],
-['007','Episode Seven — Phoenix','4:51 · the sound of Arizona','episode-07'],
-['008','Episode Eight — Disappearance and Return','4:05 · in his own 2023 words','episode-08'],
-['009','Episode Nine — The Voice','4:11 · process','episode-09']
+['001','Episode One — 2017–2023','3:52','Interview footage from 2017 to 2023. Tahmire Robinson talks about starting LGDA and making records.','BoundToCreate (2017), RWRS (2020), Beer with Peers (2023)','None'],
+['002','Episode Two — Ownership','4:05','Interview footage about owning the label, selling direct, and building LGDA as a company.','RapRoots (2020), BoundToCreate (2017), Beer with Peers (2023)','None in the episode'],
+['003','Episode Three — Presence','4:09','Interview and film footage from 2017 to 2023, including the Grand Entrance short film.','BoundToCreate (2017), RWRS (2020), Grand Entrance (2023), Beer with Peers (2023)','Not credited in LGDA records'],
+['004','Episode Four — West Side','4:34','Interview footage about the west side of Phoenix, Maryvale, and funding his own shows.','RWRS (2020), Beer with Peers (2023), RapRoots (2020)','Stone Mountain, on title and end cards'],
+['005','Episode Five — Stillness','3:20','Interview footage about depression, sitting with himself during COVID, and relief.','BoundToCreate (2017), RapRoots (2020), Beer with Peers (2023)','Yellow Italy, on title and end cards'],
+['006','Episode Six — The Room He Built','4:40','Interview footage about making the Midnight video, hard years, and building LGDA.','RapRoots (2020), founder live footage (2018 file, show date unconfirmed)','One Of Us and Been With Us, on title and end cards'],
+['007','Episode Seven — Phoenix','4:51','Interview footage about Phoenix music, the Palace recording, and the origin of the Slator Blacc name.','RWRS (2020)','Stone Mountain and OsoEastLakePark, on cards'],
+['008','Episode Eight — Disappearance and Return','4:05','A 2023 interview about the hiatus after Black Foot Ronin and returning to music.','Beer with Peers (2023), founder live footage (date and venue not located)','Won\'t Shake and Out The Window, on cards'],
+['009','Episode Nine — The Voice','4:11','Interview footage about his influences and process, with footage from the Grand Entrance short film.','BoundToCreate (2017), Grand Entrance (2023), founder live footage (date and venue not located)','Midnight and Noir, on cards']
 ];
+function slug(e){return 'episode-0'+parseInt(e[0],10);}
 function card(e){
- return '<div class="card" onclick="play(\'media/'+e[3]+'.mp4\',\''+e[1].replace(/'/g,"\\'")+'\',\'LGDA '+e[0]+' · '+e[2].replace(/'/g,"\\'")+'\')">'
- +'<div class="thumb"><img src="posters/'+e[3]+'.jpg" alt="'+e[1]+'" loading="lazy"><div class="play">▶</div></div>'
- +'<div class="body"><p class="spine">LGDA '+e[0]+'</p><h3>'+e[1]+'</h3><p>'+e[2]+'</p></div></div>';
+ var credits='<p class="credits"><b>Featuring:</b> Tahmire Robinson<br><b>Writer / Director:</b> Not credited in LGDA records<br><b>Source footage:</b> '+e[4]+'<br><b>Music:</b> '+e[5]+'<br><b>Year:</b> 2026 · <b>Runtime:</b> '+e[2]+'</p>';
+ return '<div class="card" onclick="play(\'media/'+slug(e)+'.mp4\',\''+e[1].replace(/'/g,"\'")+'\',\'LGDA '+e[0]+' · 2026 · '+e[2]+'\')">'
+ +'<div class="thumb"><img src="posters/'+slug(e)+'.jpg" alt="'+e[1]+'" loading="lazy"><div class="play">▶</div></div>'
+ +'<div class="body"><p class="spine">LGDA '+e[0]+'</p><h3>'+e[1]+'</h3><p>'+e[3]+'</p>'+credits+'</div></div>';
 }
 document.getElementById('rail-series').innerHTML=EP.map(card).join('');
-document.getElementById('rail-archive').innerHTML=EP.slice(0,3).map(card).join('');
+
+var HERO=[
+{bg:'posters/grand-entrance.jpg',k:'LGDA 010 · Short Film · 2023',t:'Grand Entrance',d:'A short film. A man wakes, sits at a desk, and works. Music by Slator Blacc.',c:'<b>Writer / Director:</b> Not credited in LGDA records<br><b>Music:</b> Slator Blacc · <b>Year:</b> 2023 · <b>Runtime:</b> 2:07',src:'media/grand-entrance.mp4',meta:'LGDA 010 · Short Film · 2023 · 2:07'},
+{bg:'posters/detour-1945.jpg',k:'LGDA 011 · Film · 1945',t:'Detour',d:'A pianist hitchhiking to California picks up a dead man\'s car and identity, then picks up a woman who knows it.',c:'<b>Director:</b> Edgar G. Ulmer<br><b>Writer:</b> Martin Goldsmith<br><b>Producer:</b> Leon Fromkess<br><b>Year:</b> 1945 · <b>Runtime:</b> 68 min',src:'media/detour-1945.mp4',meta:'LGDA 011 · Film · 1945 · 68 min'},
+{bg:'posters/the-hitch-hiker-1953.jpg',k:'LGDA 012 · Film · 1953',t:'The Hitch-Hiker',d:'Two friends driving to Mexico pick up a hitchhiker who takes them hostage at gunpoint.',c:'<b>Director:</b> Ida Lupino<br><b>Writers:</b> Ida Lupino, Collier Young<br><b>Producer:</b> Collier Young<br><b>Year:</b> 1953 · <b>Runtime:</b> 71 min',src:'media/the-hitch-hiker-1953.mp4',meta:'LGDA 012 · Film · 1953 · 71 min'}
+];
+var hi=0;
+function setHero(i){hi=i;var h=HERO[i];document.getElementById('hero-bg').src=h.bg;document.getElementById('hero-k').textContent=h.k;document.getElementById('hero-title').textContent=h.t;document.getElementById('hero-desc').textContent=h.d;document.getElementById('hero-credits').innerHTML=h.c;}
+function playHero(){var h=HERO[hi];play(h.src,h.t,h.meta);}
+setInterval(function(){setHero((hi+1)%HERO.length);},9000);
 var P=document.getElementById('player'),V=document.getElementById('video');
 function play(src,title,meta){
  document.getElementById('p-title').textContent=title;
