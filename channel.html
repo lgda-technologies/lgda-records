@@ -89,7 +89,7 @@ input#q{background:#fff!important;color:#0A0A0A!important;border:1px solid #0A0A
 <header>
 <div class="bar-top">
 <a class="logo" href="channel.html"><span class="symbol"></span>LGDA&nbsp;PUBLISHING</a>
-<div class="util"><a href="licensing.html#institutional">License / Screening</a><a href="#" data-tab="search" onclick="return tab(this)">Search</a><a href="#" data-tab="my-list" onclick="return tab(this)">My List</a><a class="join" href="https://buy.stripe.com/7sY4gB9UlbHRawq5RBbZe03">Membership</a></div>
+<div class="util"><a href="licensing.html#institutional">License / Screening</a><a href="#" data-tab="search" onclick="return tab(this)">Search</a><a href="#" data-tab="my-list" onclick="return tab(this)">My List</a><a class="join" href="#shop">Records</a></div>
 </div>
 <div class="bar-nav">
 <nav class="tabs" aria-label="Primary">
@@ -105,8 +105,7 @@ input#q{background:#fff!important;color:#0A0A0A!important;border:1px solid #0A0A
 <button type="button" id="genres-btn" aria-expanded="false" onclick="toggleGenres()">Genres&nbsp;▾</button>
 <span class="nav-sep"></span>
 <span class="nav-label">Own</span>
-<a href="#" data-tab="editions" onclick="return tab(this)">Editions</a>
-<a href="#" data-tab="membership" onclick="return tab(this)">Membership</a>
+<a href="#" data-tab="editions" onclick="return tab(this)">Records</a>
 </nav>
 </div>
 <nav class="genres" id="genres" aria-label="Genres">
@@ -117,7 +116,7 @@ input#q{background:#fff!important;color:#0A0A0A!important;border:1px solid #0A0A
 </header>
 
 <section class="thesis"><p class="k">LGDA Publishing</p><h2>LGDA publishes films, records, and archive work as complete publications — watch free, read the context, own the edition.</h2></section>
-<section class="thesis" style="padding-top:28px;padding-bottom:28px"><p class="k">Own · Join · License</p><p style="margin:.6em 0 0;font-size:1.02rem"><a href="#shop" style="font-weight:700;text-decoration:underline;text-underline-offset:3px">Collector Editions</a> — Within Our Gates Blu-ray $45 · 75 Maryvale's cassette $25 · lathe-cut vinyl $85 · Archive Volume One $75, numbered and threshold-made. &nbsp;<a href="https://buy.stripe.com/7sY4gB9UlbHRawq5RBbZe03" style="font-weight:700;text-decoration:underline;text-underline-offset:3px">Membership $9.99/mo</a> &nbsp;<a href="licensing.html#institutional" style="font-weight:700;text-decoration:underline;text-underline-offset:3px">Institutional License / Screening Rights</a></p></section>
+<section class="thesis" style="padding-top:28px;padding-bottom:28px"><p class="k">Own · License</p><p style="margin:.6em 0 0;font-size:1.02rem"><a href="#shop" style="font-weight:700;text-decoration:underline;text-underline-offset:3px">LGDA Records</a> — nine chapters, 27 tracks. Album $14.99 · track $5.99 on Bandcamp. &nbsp;<a href="index.html#list" style="font-weight:700;text-decoration:underline;text-underline-offset:3px">Archive Notices</a> &nbsp;<a href="licensing.html#institutional" style="font-weight:700;text-decoration:underline;text-underline-offset:3px">Institutional License / Screening Rights</a></p></section>
 <div class="hero">
 <img class="bg" id="hero-bg" src="posters/grand-entrance.jpg" alt="">
 <div class="shade"></div>
@@ -153,7 +152,7 @@ input#q{background:#fff!important;color:#0A0A0A!important;border:1px solid #0A0A
 <div class="rail swipe">
 <div class="card" onclick="play('media/within-our-gates-1920.mp4','Within Our Gates','LGDA 013 · Film · 1920 · about 80 min · Oscar Micheaux')">
 <div class="thumb"><img src="posters/within-our-gates-1920.jpg" alt="Within Our Gates" loading="lazy"><div class="play">▶</div></div>
-<div class="body"><p class="spine">LGDA 013</p><h3>Within Our Gates</h3><p>A teacher travels north to raise money for a school for Black children in the South. Silent film. Contains racist violence.</p><p class="credits"><b>Writer / Director / Producer:</b> Oscar Micheaux<br><b>Cast:</b> Evelyn Preer, Floy Clements, Charles D. Lucas<br><b>Production:</b> Micheaux Book &amp; Film Company<br><b>Year:</b> 1920 · <b>Runtime:</b> about 80 min</p><p class="credits">Collector Blu-ray edition, silent as it stands. $45 pre-order, cap 100, threshold 25 paid preorders by March 1, 2027, full refund if missed.</p><p><a href="https://buy.stripe.com/aFafZjgiJcLVdICdk3bZe09" onclick="event.stopPropagation()" style="font-weight:700;text-decoration:underline;text-underline-offset:3px">Pre-order — $45</a></p></div></div>
+<div class="body"><p class="spine">LGDA 013</p><h3>Within Our Gates</h3><p>A teacher travels north to raise money for a school for Black children in the South. Silent film. Contains racist violence.</p><p class="credits"><b>Writer / Director / Producer:</b> Oscar Micheaux<br><b>Cast:</b> Evelyn Preer, Floy Clements, Charles D. Lucas<br><b>Production:</b> Micheaux Book &amp; Film Company<br><b>Year:</b> 1920 · <b>Runtime:</b> about 80 min</p></div></div>
 <div class="card" onclick="play('media/body-and-soul-1925.mp4','Body and Soul','LGDA 014 · Film · 1925 · about 79 min · Oscar Micheaux')">
 <div class="thumb"><img src="posters/body-and-soul-1925.jpg" alt="Body and Soul" loading="lazy"><div class="play">▶</div></div>
 <div class="body"><p class="spine">LGDA 014</p><h3>Body and Soul</h3><p>An escaped convict poses as a reverend in a Georgia town and schemes to rob his congregation. Silent film.</p><p class="credits"><b>Writer / Director / Producer:</b> Oscar Micheaux<br><b>Cast:</b> Paul Robeson, Mercedes Gilbert, Julia Theresa Russell<br><b>Production:</b> Micheaux Film Corporation<br><b>Year:</b> 1925 · <b>Runtime:</b> about 79 min</p></div></div>
@@ -227,58 +226,57 @@ input#q{background:#fff!important;color:#0A0A0A!important;border:1px solid #0A0A
 <div class="row" data-cat="my-list"><h2>My List</h2><div class="rail" id="my-list-rail"><div class="card"><div class="body"><p class="spine">My List</p><h3>Nothing saved yet</h3><p>Saved titles will appear here on this device.</p></div></div></div></div>
 <section class="stay" id="after">
 <p class="k">After the screening</p>
-<h2 style="font-weight:normal;font-size:1.7rem;margin:.2em 0">Continue. Read the Archive. Own the Publication.</h2>
+<h2 style="font-weight:normal;font-size:1.7rem;margin:.2em 0">Continue. Read the Archive. Own the Records.</h2>
 <p>Watch first. Then decide.</p>
-<p><a class="btn ghost" href="#series">Continue</a> <a class="btn ghost" href="#archive">Read the Archive</a> <a class="btn" href="#shop">Own the Publication</a></p>
+<p><a class="btn ghost" href="#series">Continue</a> <a class="btn ghost" href="#archive">Read the Archive</a> <a class="btn" href="#shop">Own the Records</a></p>
 </section>
 
 <section class="stay" id="join" data-cat="membership">
-<p class="k">Subscription</p>
+<p class="k">Archive Notices</p>
 <h2 style="font-weight:normal;font-size:1.7rem;margin:.2em 0">Stay with LGDA.</h2>
-<p>Members get early screenings of new films, archive access, and first access to collector editions.</p>
-<p>The films above stream free. Membership is paid support, early screenings, and archive access by email while the member library is built.</p>
-<p class="price">$9.99 / MONTH</p>
-<a class="btn" href="https://buy.stripe.com/7sY4gB9UlbHRawq5RBbZe03">Join LGDA</a>
-<p class="fine">Cancel anytime through Stripe. Films and physical editions you own stay yours either way.</p>
-<h3 style="font-weight:normal;font-size:1.25rem;margin:1.4em 0 .2em">Founding Collectors — first 100</h3>
-<p>The first 100 members and Archive Notices subscribers get a founding number, first access to collector editions, and first access to the Within Our Gates collector edition, now open for $45 pre-orders.</p>
-<p><a class="btn ghost" href="index.html#list">Claim a founding number — Archive Notices</a></p>
+<p>Archive Notices — new records, publications, and restorations. One email when something real lands. Nothing else.</p>
+<p><a class="btn" href="index.html#list">Receive Archive Notices</a> <a class="btn ghost" href="#shop">Own the Records</a></p>
 </section>
 
-<section id="publication-within-our-gates" data-cat="films archive editions">
+<section id="publication-within-our-gates" data-cat="films archive">
 <p class="k">Publication 013 · Complete Object</p>
 <h2 style="font-size:clamp(2rem,5vw,3.6rem);letter-spacing:-.03em;margin:.2em 0">Within Our Gates</h2>
-<nav class="pubnav"><a href="#pub-watch">Watch</a><a href="#pub-read">Read</a><a href="#pub-archive">Archive</a><a href="#pub-credits">Credits</a><a href="#pub-edition">Edition</a><a href="#pub-license">License</a></nav>
+<nav class="pubnav"><a href="#pub-watch">Watch</a><a href="#pub-read">Read</a><a href="#pub-archive">Archive</a><a href="#pub-credits">Credits</a><a href="#pub-license">License</a></nav>
 <div id="pub-watch"><h3>Watch</h3><p><button class="btn" onclick="play('media/within-our-gates-1920.mp4','Within Our Gates','LGDA 013 · Film · 1920 · about 80 min · Oscar Micheaux')">▶ Watch free</button></p></div>
 <div id="pub-read"><h3>Read</h3><p style="max-width:680px">A teacher travels north to raise money for a school for Black children in the South. Oscar Micheaux made the film in 1920, one year after the Red Summer. It is presented silent. A scored edition is proposed; it is not yet made. Contains racist violence.</p></div>
 <div id="pub-archive"><h3>Archive</h3><p style="max-width:680px">Publication 013 in the LGDA catalog, beside Body and Soul (014). Program notes and restoration reporting are issued through Archive Notices.</p></div>
 <div id="pub-credits"><h3>Credits</h3><p class="credits"><b>Writer / Director / Producer:</b> Oscar Micheaux<br><b>Cast:</b> Evelyn Preer, Floy Clements, Charles D. Lucas<br><b>Production:</b> Micheaux Book &amp; Film Company<br><b>Year:</b> 1920 · <b>Runtime:</b> about 80 min</p></div>
-<div id="pub-edition"><h3>Edition</h3><p>Collector Blu-ray edition, presented silent as it stands, with archive context and program notes. Numbered, cap 100. Threshold-made: manufactures at 25 paid preorders. Full refund if the threshold is missed. Shipping charged at fulfillment.</p><p class="price">$45</p><p><a class="btn" href="https://buy.stripe.com/aFafZjgiJcLVdICdk3bZe09">Pre-order — $45</a> <a class="btn ghost" href="index.html#list">Archive Notices</a></p></div>
+
 <div id="pub-license"><h3>Institutional License / Rights</h3><p style="max-width:680px">Screening, program, and collection use of the LGDA edition — presentation, program notes, archive context. The film itself is public domain; what LGDA licenses is its edition. Terms are set per acquisition, in writing.</p><p><a class="btn ghost" href="licensing.html#institutional">License / Screening Rights</a></p></div>
 </section>
 <section id="shop" data-cat="editions">
-<p class="k">Editions</p>
-<h2 style="font-weight:normal;font-size:1.7rem;margin:.2em 0 .4em">Own the publication.</h2>
-<p style="color:#cfc9ba">Numbered, capped, threshold pre-order, no repress. Full refund if a threshold is missed. Shipping is charged at fulfillment, not added at checkout.</p>
+<p class="k">LGDA Records · Slator Blacc</p>
+<h2 style="font-weight:normal;font-size:1.7rem;margin:.2em 0 .4em">Nine chapters. Twenty-seven tracks.</h2>
+<p>Listen free on Bandcamp. Own what stays with you.</p>
 <div class="grid shop">
-<div class="card"><h3>Publication 013 — Within Our Gates, Collector Blu-ray</h3><p>Silent edition as it stands, with archive context and program notes. Numbered, cap 100, threshold 25 preorders by March 1, 2027. Full refund if missed.</p><p class="price">$45</p><p><a href="https://buy.stripe.com/aFafZjgiJcLVdICdk3bZe09">Pre-order</a> · <a href="#publication-within-our-gates">Publication notes</a></p></div>
-<div class="card"><h3>Publication 001 — 75 Maryvale's, Edition 01 Cassette</h3><p>Numbered cassette. Cap 50, threshold 20 preorders. Music by Slator Blacc.</p><p class="price">$25</p><p><a href="https://buy.stripe.com/5kQ14p9UlbHR482bbVbZe05">Pre-order</a> · <a href="edition.html">Edition notes</a></p></div>
-<div class="card"><h3>Publication 001 — 75 Maryvale's, Lathe-Cut Vinyl</h3><p>Numbered lathe-cut vinyl. Cap 25, threshold 10 preorders. Lathe cuts have more surface noise than pressed vinyl. Music by Slator Blacc.</p><p class="price">$85</p><p><a href="https://buy.stripe.com/3cI5kFeaBh2bdIC7ZJbZe06">Pre-order</a> · <a href="edition.html">Edition notes</a></p></div>
-<div class="card"><h3>The LGDA Archive, Volume One</h3><p>Bound book. Cap 100, threshold 25 preorders.</p><p class="price">$75</p><p><a href="https://buy.stripe.com/4gMbJ37Md4fp1ZU1BlbZe07">Pre-order</a> · <a href="archive-book.html">Volume notes</a></p></div>
-<div class="card"><h3>Episode &amp; Film Editions</h3><p>Not yet for sale. Numbered physical editions of the episodes and short films, with music and archive material included. Announced through Archive Notices when format and price are set.</p><p><a href="index.html#list">Archive Notices</a></p></div>
+<div class="card"><img src="covers/ch01-black-foot-ronin-vol-two.webp" alt="Black Foot Ronin Vol. Two cover" loading="lazy" style="width:100%;aspect-ratio:1;object-fit:cover"><h3>Chapter 01 — Black Foot Ronin Vol. Two</h3><p>Midnight · The Southside · Innocence</p><p class="price">Album $14.99 · Track $5.99</p><p><a href="https://slatorblacc.bandcamp.com/album/black-foot-ronin-vol-two">Listen free / own on Bandcamp</a></p></div>
+<div class="card"><img src="covers/ch02-black-foot-ronin.webp" alt="Black Foot Ronin cover" loading="lazy" style="width:100%;aspect-ratio:1;object-fit:cover"><h3>Chapter 02 — Black Foot Ronin</h3><p>Noir · Done Told Y'all · I Did It</p><p class="price">Album $14.99 · Track $5.99</p><p><a href="https://slatorblacc.bandcamp.com/album/black-foot-ronin">Listen free / own on Bandcamp</a></p></div>
+<div class="card"><img src="covers/ch03-in-the-desert.webp" alt="In The Desert cover" loading="lazy" style="width:100%;aspect-ratio:1;object-fit:cover"><h3>Chapter 03 — In The Desert</h3><p>Tokyo · Yellow Italy · 31 Wings</p><p class="price">Album $14.99 · Track $5.99</p><p><a href="https://slatorblacc.bandcamp.com/album/in-the-desert">Listen free / own on Bandcamp</a></p></div>
+<div class="card"><img src="covers/ch04-75-maryvales.webp" alt="75 Maryvale's cover" loading="lazy" style="width:100%;aspect-ratio:1;object-fit:cover"><h3>Chapter 04 — 75 Maryvale's</h3><p>Grand Entrance · Stone Mountain · OsoEastLakePark</p><p class="price">Album $14.99 · Track $5.99</p><p><a href="https://slatorblacc.bandcamp.com/album/75-maryvales">Listen free / own on Bandcamp</a></p></div>
+<div class="card"><img src="covers/ch05-porter-ave.webp" alt="Porter Ave cover" loading="lazy" style="width:100%;aspect-ratio:1;object-fit:cover"><h3>Chapter 05 — Porter Ave</h3><p>Blue Beamer · Higher Ground · Tripper</p><p class="price">Album $14.99 · Track $5.99</p><p><a href="https://slatorblacc.bandcamp.com/music">Listen free / own on Bandcamp</a></p></div>
+<div class="card"><img src="covers/ch06-from-darkness-came-dust.webp" alt="From Darkness Came Dust cover" loading="lazy" style="width:100%;aspect-ratio:1;object-fit:cover"><h3>Chapter 06 — From Darkness Came Dust</h3><p>Won't Shake · Out The Window · The Antidote</p><p class="price">Album $14.99 · Track $5.99</p><p><a href="https://slatorblacc.bandcamp.com/album/from-darkness-came-dust">Listen free / own on Bandcamp</a></p></div>
+<div class="card"><img src="covers/ch07-the-golden-child.webp" alt="The Golden Child cover" loading="lazy" style="width:100%;aspect-ratio:1;object-fit:cover"><h3>Chapter 07 — The Golden Child</h3><p>The Golden Child · Been With Us · No Conversation</p><p class="price">Album $14.99 · Track $5.99</p><p><a href="https://slatorblacc.bandcamp.com/album/the-golden-child">Listen free / own on Bandcamp</a></p></div>
+<div class="card"><img src="covers/ch08-bungaloo-blue.webp" alt="Bungaloo Blue cover" loading="lazy" style="width:100%;aspect-ratio:1;object-fit:cover"><h3>Chapter 08 — Bungaloo Blue</h3><p>Black Summer · Who? · Red Light</p><p class="price">Album $14.99 · Track $5.99</p><p><a href="https://slatorblacc.bandcamp.com/album/bungaloo-blue">Listen free / own on Bandcamp</a></p></div>
+<div class="card"><img src="covers/ch09-bungaloo-blue-vol-two.webp" alt="Bungaloo Blue Vol. Two cover" loading="lazy" style="width:100%;aspect-ratio:1;object-fit:cover"><h3>Chapter 09 — Bungaloo Blue Vol. Two</h3><p>One Of Us · Toothpick · Pay Off</p><p class="price">Album $14.99 · Track $5.99</p><p><a href="https://slatorblacc.bandcamp.com/album/bungaloo-blue-vol-two">Listen free / own on Bandcamp</a></p></div>
 </div>
+<p style="margin-top:2em"><a href="https://slatorblacc.bandcamp.com">All records on Bandcamp</a> · <a href="index.html#list">Archive Notices</a></p>
 </section>
 </main>
 
 <footer>
-<p><a href="index.html">LGDA Publishing</a> · <a href="licensing.html#institutional">License / Screening Rights</a> · <a href="submissions.html">Publish with LGDA</a></p>
+<p><a href="index.html">LGDA Publishing</a> · <a href="https://slatorblacc.bandcamp.com">Bandcamp</a> · <a href="index.html#list">Archive Notices</a> · <a href="licensing.html#institutional">License / Screening Rights</a> · <a href="submissions.html">Publish with LGDA</a></p>
 <p>LGDA Technologies, Phoenix, Arizona.</p>
 </footer>
 
 <div id="player">
 <div class="bar"><span class="symbol"></span><div><p class="spine" id="p-meta"></p><h3 id="p-title"></h3></div><button id="close" onclick="stop()">✕ Close</button></div>
 <video id="video" controls playsinline preload="metadata"></video>
-<div id="after-watch"><p class="k">After the screening</p><form id="end-form"><p>Archive Notices — new publications, restorations, editions. One email when something real lands.</p><input class="email" type="email" required placeholder="Email address" aria-label="Email address"> <button class="btn" type="submit">Receive Archive Notices</button><p id="end-msg" class="fine"></p></form><p><button class="btn ghost" onclick="stop();location.hash='series'">Continue</button><button class="btn ghost" onclick="stop();location.hash='archive'">Read the Archive</button><button class="btn" onclick="stop();location.hash='shop'">Own the Publication</button></p></div>
+<div id="after-watch"><p class="k">After the screening</p><form id="end-form"><p>Archive Notices — new records, publications, restorations. One email when something real lands.</p><input class="email" type="email" required placeholder="Email address" aria-label="Email address"> <button class="btn" type="submit">Receive Archive Notices</button><p id="end-msg" class="fine"></p></form><p><button class="btn ghost" onclick="stop();location.hash='series'">Continue</button><button class="btn ghost" onclick="stop();location.hash='archive'">Read the Archive</button><button class="btn" onclick="stop();location.hash='shop'">Own the Records</button></p></div>
 </div>
 
 <script>
