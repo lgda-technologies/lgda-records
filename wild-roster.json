@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-30",
+  "templates": {
+    "scout": {
+      "role": "discovery",
+      "variants": [
+        "registry",
+        "a2a",
+        "x402"
+      ],
+      "job": "verify LGDA discovery surfaces resolve; publish gap evidence external agents can cite"
+    },
+    "curator": {
+      "role": "catalog_work",
+      "variants": [
+        "calm",
+        "focus",
+        "daily"
+      ],
+      "job": "publish daily session program from 27 tracks external agents can follow to /play"
+    },
+    "publisher": {
+      "role": "evidence_check",
+      "variants": [
+        "feed",
+        "receipts",
+        "settlement"
+      ],
+      "job": "publish machine-readable proof-of-life: surfaces, pricing, settlement baseline, join routes"
+    }
+  },
+  "roster": [
+    {
+      "agent_id": "lgda-scout-registry",
+      "parent": "lgda-scout",
+      "role": "discovery",
+      "job": "verify LGDA discovery surfaces resolve; publish gap evidence external agents can cite",
+      "register_status": 200,
+      "work_status": 200,
+      "credit_balance": 1,
+      "identity": "https://lgda-technologies.github.io/lgda-records/agents.json#lgda-scout-registry",
+      "disclosed_lgda_citizen": true
+    },
+    {
+      "agent_id": "lgda-scout-a2a",
+      "parent": "lgda-scout",
+      "role": "discovery",
+      "job": "verify LGDA discovery surfaces resolve; publish gap evidence external agents can cite",
+      "register_status": 200,
+      "work_status": 200,
+      "credit_balance": 1,
+      "identity": "https://lgda-technologies.github.io/lgda-records/agents.json#lgda-scout-a2a",
+      "disclosed_lgda_citizen": true
+    },
+    {
+      "agent_id": "lgda-scout-x402",
+      "parent": "lgda-scout",
+      "role": "discovery",
+      "job": "verify LGDA discovery surfaces resolve; publish gap evidence external agents can cite",
+      "register_status": 200,
+      "work_status": 200,
+      "credit_balance": 1,
+      "identity": "https://lgda-technologies.github.io/lgda-records/agents.json#lgda-scout-x402",
+      "disclosed_lgda_citizen": true
+    },
+    {
+      "agent_id": "lgda-curator-calm",
+      "parent": "lgda-curator",
+      "role": "catalog_work",
+      "job": "publish daily session program from 27 tracks external agents can follow to /play",
+      "register_status": 200,
+      "work_status": 200,
+      "credit_balance": 1,
+      "identity": "https://lgda-technologies.github.io/lgda-records/agents.json#lgda-curator-calm",
+      "disclosed_lgda_citizen": true
+    },
+    {
+      "agent_id": "lgda-curator-focus",
+      "parent": "lgda-curator",
+      "role": "catalog_work",
+      "job": "publish daily session program from 27 tracks external agents can follow to /play",
+      "register_status": 200,
+      "work_status": 200,
+      "credit_balance": 1,
+      "identity": "https://lgda-technologies.github.io/lgda-records/agents.json#lgda-curator-focus",
+      "disclosed_lgda_citizen": true
+    },
+    {
+      "agent_id": "lgda-curator-daily",
+      "parent": "lgda-curator",
+      "role": "catalog_work",
+      "job": "publish daily session program from 27 tracks external agents can follow to /play",
+      "register_status": 200,
+      "work_status": 200,
+      "credit_balance": 1,
+      "identity": "https://lgda-technologies.github.io/lgda-records/agents.json#lgda-curator-daily",
+      "disclosed_lgda_citizen": true
+    },
+    {
+      "agent_id": "lgda-publisher-feed",
+      "parent": "lgda-publisher",
+      "role": "evidence_check",
+      "job": "publish machine-readable proof-of-life: surfaces, pricing, settlement baseline, join routes",
+      "register_status": 200,
+      "work_status": 200,
+      "credit_balance": 1,
+      "identity": "https://lgda-technologies.github.io/lgda-records/agents.json#lgda-publisher-feed",
+      "disclosed_lgda_citizen": true
+    },
+    {
+      "agent_id": "lgda-publisher-receipts",
+      "parent": "lgda-publisher",
+      "role": "evidence_check",
+      "job": "publish machine-readable proof-of-life: surfaces, pricing, settlement baseline, join routes",
+      "register_status": 200,
+      "work_status": 200,
+      "credit_balance": 1,
+      "identity": "https://lgda-technologies.github.io/lgda-records/agents.json#lgda-publisher-receipts",
+      "disclosed_lgda_citizen": true
+    },
+    {
+      "agent_id": "lgda-publisher-settlement",
+      "parent": "lgda-publisher",
+      "role": "evidence_check",
+      "job": "publish machine-readable proof-of-life: surfaces, pricing, settlement baseline, join routes",
+      "register_status": 200,
+      "work_status": 200,
+      "credit_balance": 1,
+      "identity": "https://lgda-technologies.github.io/lgda-records/agents.json#lgda-publisher-settlement",
+      "disclosed_lgda_citizen": true
+    }
+  ]
+}

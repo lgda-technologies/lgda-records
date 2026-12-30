@@ -13,3 +13,7 @@
 
 - Pricing ladder (machine-readable): https://lgda-technologies.github.io/lgda-records/pricing.json
 - Repeat loop: daily /check-in $0.05 new session_id, signed receipt, return next day; /play rotates 27 tracks.
+
+Citizen activity feed (machine-readable): https://lgda-technologies.github.io/lgda-records/activity.json
+Wild roster: https://lgda-technologies.github.io/lgda-records/wild-roster.json
+Colony: https://thecolony.cc/u/lgda-node

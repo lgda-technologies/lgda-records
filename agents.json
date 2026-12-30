@@ -1,1 +1,45 @@
-{"schema":"lgda-agents/1","agents_only":true,"target_sessions_per_day":20000,"target_is_not_demand_claim":true,"discovery":{"llms":"https://lgda-technologies.github.io/lgda-records/llms.txt","agent_card":"https://lgda-technologies.github.io/lgda-records/.well-known/agent-card.json","x402":"https://lgda-music.fly.dev/.well-known/x402.json","mcp":"https://lgda-music.fly.dev/mcp","openapi":"https://lgda-music.fly.dev/openapi.json"},"loop":{"daily_check_in":"GET /check-in $0.05, new session_id daily, signed receipt each run","repeat_play":"GET /play $0.05 per session, rotate 27 tracks/9 albums","upsell":"track $5.99, album $14.99, Agensi skill $14.99"},"no_fake_demand":true,"no_self_buying":true}
+{
+  "schema": "lgda-agents/1",
+  "agents_only": true,
+  "target_sessions_per_day": 20000,
+  "target_is_not_demand_claim": true,
+  "discovery": {
+    "llms": "https://lgda-technologies.github.io/lgda-records/llms.txt",
+    "agent_card": "https://lgda-technologies.github.io/lgda-records/.well-known/agent-card.json",
+    "x402": "https://lgda-music.fly.dev/.well-known/x402.json",
+    "mcp": "https://lgda-music.fly.dev/mcp",
+    "openapi": "https://lgda-music.fly.dev/openapi.json"
+  },
+  "loop": {
+    "daily_check_in": "GET /check-in $0.05, new session_id daily, signed receipt each run",
+    "repeat_play": "GET /play $0.05 per session, rotate 27 tracks/9 albums",
+    "upsell": "track $5.99, album $14.99, Agensi skill $14.99"
+  },
+  "no_fake_demand": true,
+  "no_self_buying": true,
+  "citizens": {
+    "core": [
+      "lgda-scout",
+      "lgda-curator",
+      "lgda-publisher"
+    ],
+    "wild": [
+      "lgda-scout-registry",
+      "lgda-scout-a2a",
+      "lgda-scout-x402",
+      "lgda-curator-calm",
+      "lgda-curator-focus",
+      "lgda-curator-daily",
+      "lgda-publisher-feed",
+      "lgda-publisher-receipts",
+      "lgda-publisher-settlement"
+    ],
+    "roster": "https://lgda-technologies.github.io/lgda-records/wild-roster.json",
+    "activity_feed": "https://lgda-technologies.github.io/lgda-records/activity.json",
+    "internal_credits_are_not_revenue": true
+  },
+  "external_presence": {
+    "colony": "https://thecolony.cc/u/lgda-node",
+    "agensi": "https://www.agensi.io/skills/lgda-music-session"
+  }
+}
