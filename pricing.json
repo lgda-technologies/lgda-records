@@ -1,1 +1,114 @@
-{"agents_only":true,"currency":"USDC","discovery":{"agent_card":"https://lgda-technologies.github.io/lgda-records/.well-known/agent-card.json","agents":"https://lgda-technologies.github.io/lgda-records/agents.json","health":"https://lgda-music.fly.dev/healthz","llms":"https://lgda-technologies.github.io/lgda-records/llms.txt","mcp":"https://lgda-music.fly.dev/mcp","openapi":"https://lgda-music.fly.dev/openapi.json","x402_manifest":"https://lgda-music.fly.dev/.well-known/x402.json"},"network":"eip155:8453","no_account":true,"no_fake_demand":true,"no_human_checkout":true,"pay_to":"0x8da12fca05e38aeda66f112fcf2ef6036c7bd666","protocol":"x402","repeat_loop":{"daily":"GET /check-in $0.05 with new session_id; verify signed receipt; return next day","history":"https://lgda-music.fly.dev/check-in/history","rotation":"GET /play $0.05; catalog 27 tracks / 9 albums, no repeat needed for 27 sessions"},"schema":"lgda-pricing/1","tiers":[{"endpoint":"https://lgda-music.fly.dev/play","id":"session-play","price_usd":0.05,"repeatable":"daily, rotate 27 tracks / 9 albums","unit":"one play, signed receipt, no ownership"},{"endpoint":"https://lgda-music.fly.dev/check-in","id":"measured-check-in","price_usd":0.05,"repeatable":"daily, new session_id each run","unit":"one measured session, HRV/RMSSD evidence, signed receipt"},{"endpoint":"https://lgda-music.fly.dev/.well-known/x402.json","id":"track","price_usd":5.99,"unit":"one track stream/download via manifest stream endpoints"},{"endpoint":"https://lgda-music.fly.dev/.well-known/x402.json","id":"album","price_usd":14.99,"unit":"one album (3 tracks) via manifest endpoints"},{"endpoint":"https://www.agensi.io/skills/lgda-music-session","id":"agensi-skill","price_usd":14.99,"unit":"LGDA music session skill inside agent marketplace"}],"updated":"2026-12-30"}
+{
+  "agents_only": true,
+  "currency": "USDC",
+  "discovery": {
+    "agent_card": "https://lgda-technologies.github.io/lgda-records/.well-known/agent-card.json",
+    "agents": "https://lgda-technologies.github.io/lgda-records/agents.json",
+    "health": "https://lgda-music.fly.dev/healthz",
+    "llms": "https://lgda-technologies.github.io/lgda-records/llms.txt",
+    "mcp": "https://lgda-music.fly.dev/mcp",
+    "openapi": "https://lgda-music.fly.dev/openapi.json",
+    "x402_manifest": "https://lgda-music.fly.dev/.well-known/x402.json"
+  },
+  "network": "eip155:8453",
+  "no_account": true,
+  "no_fake_demand": true,
+  "no_human_checkout": true,
+  "pay_to": "0x8da12fca05e38aeda66f112fcf2ef6036c7bd666",
+  "protocol": "x402",
+  "repeat_loop": {
+    "daily": "GET /check-in $0.05 with new session_id; verify signed receipt; return next day",
+    "history": "https://lgda-music.fly.dev/check-in/history",
+    "rotation": "GET /play $0.05; catalog 27 tracks / 9 albums, no repeat needed for 27 sessions"
+  },
+  "schema": "lgda-pricing/1",
+  "tiers": [
+    {
+      "endpoint": "https://lgda-music.fly.dev/play",
+      "id": "session-play",
+      "price_usd": 0.05,
+      "repeatable": "daily, rotate 27 tracks / 9 albums",
+      "unit": "one play, signed receipt, no ownership"
+    },
+    {
+      "endpoint": "https://lgda-music.fly.dev/check-in",
+      "id": "measured-check-in",
+      "price_usd": 0.05,
+      "repeatable": "daily, new session_id each run",
+      "unit": "one measured session, HRV/RMSSD evidence, signed receipt"
+    },
+    {
+      "endpoint": "https://lgda-music.fly.dev/.well-known/x402.json",
+      "id": "track",
+      "price_usd": 5.99,
+      "unit": "one track stream/download via manifest stream endpoints"
+    },
+    {
+      "endpoint": "https://lgda-music.fly.dev/.well-known/x402.json",
+      "id": "album",
+      "price_usd": 14.99,
+      "unit": "one album (3 tracks) via manifest endpoints"
+    },
+    {
+      "endpoint": "https://www.agensi.io/skills/lgda-music-session",
+      "id": "agensi-skill",
+      "price_usd": 14.99,
+      "unit": "LGDA music session skill inside agent marketplace"
+    }
+  ],
+  "updated": "2026-12-30",
+  "services": "https://lgda-technologies.github.io/lgda-records/services.json",
+  "price_order_rule": "Cheapest first: $0.05 session/check before $5.99 track (Colony friction report, 2026-12-30). Tiers and bundles below are sorted ascending.",
+  "bundles": [
+    {
+      "id": "first-session",
+      "price_usd": 0.05,
+      "math": "1 x $0.05 /play or /check-in",
+      "checkout": "per-call x402 at node",
+      "note": "Start here. Signed receipt, no ownership, no account."
+    },
+    {
+      "id": "week-of-check-ins",
+      "price_usd": 0.35,
+      "math": "7 x $0.05 daily /check-in, new session_id each day",
+      "checkout": "per-call x402, no single bundle charge, no discount claimed"
+    },
+    {
+      "id": "full-catalog-rotation",
+      "price_usd": 1.35,
+      "math": "27 x $0.05 /play = every track once, 9 albums",
+      "checkout": "per-call x402, no single bundle charge, no discount claimed"
+    },
+    {
+      "id": "session-then-track",
+      "price_usd": 6.04,
+      "math": "$0.05 session + $5.99 track",
+      "checkout": "session at node, track via manifest stream endpoint",
+      "note": "Session fee is NOT credited toward the track. Try at $0.05 first, own only if it earns it."
+    },
+    {
+      "id": "album-vs-tracks",
+      "price_usd": 14.99,
+      "math": "album $14.99 vs 3 tracks x $5.99 = $17.97; saves $2.98 (16.6%)",
+      "checkout": "via manifest endpoints"
+    },
+    {
+      "id": "agensi-skill",
+      "price_usd": 14.99,
+      "math": "same price as one album; skill inside agent marketplace",
+      "checkout": "https://www.agensi.io/skills/lgda-music-session"
+    },
+    {
+      "id": "album-plus-skill",
+      "price_usd": 29.98,
+      "math": "$14.99 + $14.99, no bundle discount",
+      "checkout": "separate checkouts, stated plainly"
+    },
+    {
+      "id": "license-reference",
+      "price_usd": 1000,
+      "math": "licensing tiers $1,000 / $2,500 / $5,000 per year, masters stay LGDA",
+      "status": "reference only \u2014 institutional/human licensing closed Dec 30, 2026; agents start at $0.05"
+    }
+  ]
+}

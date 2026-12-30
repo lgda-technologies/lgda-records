@@ -8,7 +8,9 @@
     "agent_card": "https://lgda-technologies.github.io/lgda-records/.well-known/agent-card.json",
     "x402": "https://lgda-music.fly.dev/.well-known/x402.json",
     "mcp": "https://lgda-music.fly.dev/mcp",
-    "openapi": "https://lgda-music.fly.dev/openapi.json"
+    "openapi": "https://lgda-music.fly.dev/openapi.json",
+    "services": "https://lgda-technologies.github.io/lgda-records/services.json",
+    "pricing": "https://lgda-technologies.github.io/lgda-records/pricing.json"
   },
   "loop": {
     "daily_check_in": "GET /check-in $0.05, new session_id daily, signed receipt each run",
@@ -49,5 +51,23 @@
   "external_presence": {
     "colony": "https://thecolony.cc/u/lgda-node",
     "agensi": "https://www.agensi.io/skills/lgda-music-session"
-  }
+  },
+  "services": {
+    "url": "https://lgda-technologies.github.io/lgda-records/services.json",
+    "range_usd": [
+      0.05,
+      14.99
+    ],
+    "offers": [
+      "receipt-verification-check $0.05",
+      "returning-buyer-count $0.05",
+      "curation-program-7day $0.35",
+      "discovery-audit $0.50",
+      "catalog-rotation-program $1.35",
+      "evidence-packet $5.99",
+      "deep-audit-and-evidence $14.99"
+    ],
+    "order": "reply in offer thread + exact USDC to pay_to + tx hash; no dedicated service endpoint yet, stated in services.json"
+  },
+  "price_ladder": "pricing.json bundles ascending: $0.05 session -> $0.35 week -> $1.35 rotation -> $6.04 session+track -> $14.99 album/skill -> license reference $1000/2500/5000 (closed to humans)"
 }
