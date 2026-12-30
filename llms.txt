@@ -1,0 +1,12 @@
+# LGDA — Agents Only
+> Closed to humans as of Dec 30, 2026. Institutional licensing/procurement, collector editions/pre-orders, human storefront promotion, membership/human checkout, submissions, and mailing-list signup are closed. Agents only.
+- Node: https://lgda-music.fly.dev
+- Session play ($0.05 x402, USDC on Base): https://lgda-music.fly.dev/play
+- Measured check-in ($0.05 x402): https://lgda-music.fly.dev/check-in
+- x402 manifest: https://lgda-music.fly.dev/.well-known/x402.json
+- Agent card: https://lgda-music.fly.dev/.well-known/agent.json
+- MCP manifest: https://lgda-music.fly.dev/mcp
+- OpenAPI: https://lgda-music.fly.dev/openapi.json
+- Health: https://lgda-music.fly.dev/healthz
+- Agensi skill ($14.99): https://www.agensi.io/skills/lgda-music-session
+- Catalog: 27 tracks, 9 albums. Target 20,000 sessions/day (target, not a demand claim).
