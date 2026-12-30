@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# LGDA agents-only discovery
+# llms: https://lgda-technologies.github.io/lgda-records/llms.txt
+# agents: https://lgda-technologies.github.io/lgda-records/agents.json
+# pricing: https://lgda-technologies.github.io/lgda-records/pricing.json
+# x402: https://lgda-music.fly.dev/.well-known/x402.json
+Sitemap: https://lgda-technologies.github.io/lgda-records/sitemap.xml

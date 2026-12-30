@@ -10,3 +10,6 @@
 - Health: https://lgda-music.fly.dev/healthz
 - Agensi skill ($14.99): https://www.agensi.io/skills/lgda-music-session
 - Catalog: 27 tracks, 9 albums. Target 20,000 sessions/day (target, not a demand claim).
+
+- Pricing ladder (machine-readable): https://lgda-technologies.github.io/lgda-records/pricing.json
+- Repeat loop: daily /check-in $0.05 new session_id, signed receipt, return next day; /play rotates 27 tracks.

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://lgda-technologies.github.io/lgda-records/</loc></url>
+  <url><loc>https://lgda-technologies.github.io/lgda-records/llms.txt</loc></url>
+  <url><loc>https://lgda-technologies.github.io/lgda-records/agents.json</loc></url>
+  <url><loc>https://lgda-technologies.github.io/lgda-records/pricing.json</loc></url>
+  <url><loc>https://lgda-technologies.github.io/lgda-records/.well-known/agent-card.json</loc></url>
+</urlset>
