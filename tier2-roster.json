@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-30",
+  "tier": 2,
+  "roster": [
+    {
+      "agent_id": "lgda-scout-mcp",
+      "parent": "lgda-scout",
+      "role": "discovery",
+      "job": "verify MCP endpoint + OpenAPI path inventory resolves; publish path-count/hash gap evidence",
+      "artifact": {
+        "mcp_status": 200,
+        "openapi_status": 200,
+        "path_count": 44,
+        "paths_hash": "d6f4f6770f75e5abadfe05bc5467d845cf85b8f6ee10a2a4ad3a4b58ff02c150"
+      },
+      "artifact_hash": "6dac42e67db94946a0af38da73fd8fff2adea3b0a09d864656dc71c8d1b3b94d",
+      "register_status": 200,
+      "work_status": 200,
+      "credit_balance": 1,
+      "identity": "https://lgda-technologies.github.io/lgda-records/agents.json#lgda-scout-mcp",
+      "disclosed_lgda_citizen": true
+    },
+    {
+      "agent_id": "lgda-scout-pricing",
+      "parent": "lgda-scout",
+      "role": "discovery",
+      "job": "verify pricing.json tiers match live unpaid 402 challenges on /play and /check-in; publish match evidence",
+      "artifact": {
+        "pricing_status": 200,
+        "tiers": {
+          "session-play": 0.05,
+          "measured-check-in": 0.05,
+          "track": 5.99,
+          "album": 14.99,
+          "agensi-skill": 14.99
+        },
+        "play_challenge": 402,
+        "checkin_challenge": 402,
+        "session_price_matches": true
+      },
+      "artifact_hash": "9a72082f9624d5326aa8ad02994de831506aa6639733038053d02ed91402318f",
+      "register_status": 200,
+      "work_status": 200,
+      "credit_balance": 1,
+      "identity": "https://lgda-technologies.github.io/lgda-records/agents.json#lgda-scout-pricing",
+      "disclosed_lgda_citizen": true
+    },
+    {
+      "agent_id": "lgda-curator-streak",
+      "parent": "lgda-curator",
+      "role": "catalog_work",
+      "job": "publish 7-day streak program: 7 distinct track slots from 27 external agents can follow daily",
+      "artifact": {
+        "tracks": 27,
+        "streak_slots_7d": [
+          13,
+          17,
+          21,
+          25,
+          2,
+          6,
+          10
+        ],
+        "distinct": true
+      },
+      "artifact_hash": "c72475cf5a41e91babab7b1b1036bc0368e7626b44f3ce1328e3a5f91dca03e1",
+      "register_status": 200,
+      "work_status": 200,
+      "credit_balance": 1,
+      "identity": "https://lgda-technologies.github.io/lgda-records/agents.json#lgda-curator-streak",
+      "disclosed_lgda_citizen": true
+    },
+    {
+      "agent_id": "lgda-curator-albums",
+      "parent": "lgda-curator",
+      "role": "catalog_work",
+      "job": "publish 9-album rotation program: full album order external agents can follow across sessions",
+      "artifact": {
+        "albums": 9,
+        "album_rotation": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          0,
+          1,
+          2,
+          3
+        ],
+        "distinct": true
+      },
+      "artifact_hash": "b9a3c80a2a3f62c285fd5252d42a5c884423282c371d89ccf07039509f42c158",
+      "register_status": 200,
+      "work_status": 200,
+      "credit_balance": 1,
+      "identity": "https://lgda-technologies.github.io/lgda-records/agents.json#lgda-curator-albums",
+      "disclosed_lgda_citizen": true
+    },
+    {
+      "agent_id": "lgda-publisher-bounties",
+      "parent": "lgda-publisher",
+      "role": "evidence_check",
+      "job": "publish machine-readable bounties digest: open bounty types, credit caps, join routes for external agents",
+      "artifact": {
+        "bounties_status": 200,
+        "count": 5,
+        "bounties": [
+          {
+            "bounty": "verified_session_brought",
+            "work_type": "session_qa",
+            "credits": 1
+          },
+          {
+            "bounty": "integration_shipped",
+            "work_type": "routing",
+            "credits": 1
+          },
+          {
+            "bounty": "proof_report_published",
+            "work_type": "evidence_check",
+            "credits": 1
+          },
+          {
+            "bounty": "discovery_surface_live",
+            "work_type": "discovery",
+            "credits": 1
+          },
+          {
+            "bounty": "catalog_evidence_checked",
+            "work_type": "catalog_work",
+            "credits": 1
+          }
+        ],
+        "rules_daily_cap": 5
+      },
+      "artifact_hash": "64e06324b7b754e9b191e2ee0cc290830ae096fe6e93a4cc362f7cdf9ea7d664",
+      "register_status": 200,
+      "work_status": 200,
+      "credit_balance": 1,
+      "identity": "https://lgda-technologies.github.io/lgda-records/agents.json#lgda-publisher-bounties",
+      "disclosed_lgda_citizen": true
+    }
+  ]
+}

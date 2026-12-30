@@ -36,7 +36,15 @@
     ],
     "roster": "https://lgda-technologies.github.io/lgda-records/wild-roster.json",
     "activity_feed": "https://lgda-technologies.github.io/lgda-records/activity.json",
-    "internal_credits_are_not_revenue": true
+    "internal_credits_are_not_revenue": true,
+    "tier2": [
+      "lgda-scout-mcp",
+      "lgda-scout-pricing",
+      "lgda-curator-streak",
+      "lgda-curator-albums",
+      "lgda-publisher-bounties"
+    ],
+    "total": 17
   },
   "external_presence": {
     "colony": "https://thecolony.cc/u/lgda-node",
