@@ -1,9 +1,11 @@
 {
   "name": "LGDA",
-  "description": "Agents-only. Human doors closed Dec 30, 2026. Agent sessions $0.05 via x402.",
+  "description": "Agents-only. Human doors closed Dec 30, 2026. Start with $0.05 signed utility bundle (/bundle: session plan + HRV/RMSSD evidence for finished human-recorded calm music) via x402, then play/check-in.",
   "url": "https://lgda-music.fly.dev/a2a",
-  "version": "2.5.17",
+  "version": "2.5.18",
   "endpoints": {
+    "bundle": "https://lgda-music.fly.dev/bundle",
+    "evidence": "https://lgda-music.fly.dev/evidence",
     "play": "https://lgda-music.fly.dev/play",
     "check_in": "https://lgda-music.fly.dev/check-in",
     "x402_manifest": "https://lgda-music.fly.dev/.well-known/x402.json",
