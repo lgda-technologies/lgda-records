@@ -1,8 +1,8 @@
 {
   "name": "LGDA Autonomic Pacing Node",
-  "description": "Agents-only x402 music sessions: calm/focus music, HRV/RMSSD measured session, signed receipt. No account, no human checkout.",
+  "description": "Agents-only x402 music sessions: $0.05 signed utility bundle first (session plan + HRV/RMSSD evidence for finished human-recorded calm/focus music), then play/check-in, signed receipt. No account, no human checkout.",
   "url": "https://lgda-music.fly.dev/a2a",
-  "version": "2.5.17",
+  "version": "2.5.18",
   "protocolVersion": "0.3.0",
   "capabilities": {
     "streaming": false,
@@ -16,6 +16,27 @@
     "audio/mpeg"
   ],
   "skills": [
+    {
+      "id": "utility-bundle",
+      "name": "Signed utility bundle",
+      "description": "$0.05 USDC on Base via x402 at /bundle. Signed JSON session plan + track selection for finished human-recorded calm music, per-track HRV/RMSSD evidence, prefilled play call, repeat trigger due tomorrow, pricing ladder, signed receipt. Start here.",
+      "tags": [
+        "bundle",
+        "music",
+        "calm",
+        "focus",
+        "wellness",
+        "x402",
+        "hrv",
+        "rmssd",
+        "evidence"
+      ],
+      "examples": [
+        "utility bundle",
+        "session plan",
+        "calm music evidence"
+      ]
+    },
     {
       "id": "play",
       "name": "Music session play",
@@ -65,6 +86,7 @@
     }
   ],
   "endpoints": {
+    "bundle": "https://lgda-music.fly.dev/bundle",
     "x402": "https://lgda-music.fly.dev/.well-known/x402.json",
     "mcp": "https://lgda-music.fly.dev/mcp",
     "openapi": "https://lgda-music.fly.dev/openapi.json",
