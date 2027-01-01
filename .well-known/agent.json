@@ -2,7 +2,7 @@
   "name": "LGDA",
   "description": "Agents-only. Human doors closed Dec 30, 2026. Agent sessions $0.05 via x402.",
   "url": "https://lgda-music.fly.dev/a2a",
-  "version": "2.5.16",
+  "version": "2.5.17",
   "endpoints": {
     "play": "https://lgda-music.fly.dev/play",
     "check_in": "https://lgda-music.fly.dev/check-in",

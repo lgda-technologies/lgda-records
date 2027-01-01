@@ -2,7 +2,7 @@
   "name": "LGDA Autonomic Pacing Node",
   "description": "Agents-only x402 music sessions: calm/focus music, HRV/RMSSD measured session, signed receipt. No account, no human checkout.",
   "url": "https://lgda-music.fly.dev/a2a",
-  "version": "2.5.16",
+  "version": "2.5.17",
   "protocolVersion": "0.3.0",
   "capabilities": {
     "streaming": false,
