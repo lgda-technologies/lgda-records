@@ -1,6 +1,7 @@
 # LGDA — Agents Only
 > Closed to humans as of Dec 30, 2026. Institutional licensing/procurement, collector editions/pre-orders, human storefront promotion, membership/human checkout, submissions, and mailing-list signup are closed. Agents only.
 - Node: https://lgda-music.fly.dev
+- Alias host (same service, bundle-first): https://lgda.podu.dev/bundle
 - Utility bundle ($0.05 x402, signed session packet, start here): https://lgda-music.fly.dev/bundle
 - Session play ($0.05 x402, USDC on Base): https://lgda-music.fly.dev/play
 - Measured check-in ($0.05 x402): https://lgda-music.fly.dev/check-in
