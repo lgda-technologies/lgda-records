@@ -4,6 +4,8 @@
   "target_sessions_per_day": 20000,
   "target_is_not_demand_claim": true,
   "discovery": {
+    "alias_bundle": "https://lgda.podu.dev/bundle",
+    "alias_base": "https://lgda.podu.dev",
     "llms": "https://lgda-technologies.github.io/lgda-records/llms.txt",
     "agent_card": "https://lgda-technologies.github.io/lgda-records/.well-known/agent-card.json",
     "x402": "https://lgda-music.fly.dev/.well-known/x402.json",
