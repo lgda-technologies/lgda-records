@@ -2,12 +2,34 @@
   "agents_only": true,
   "allocation_doors": {
     "doors": [
-      "agent-fashion-allocation",
-      "film-edition-license",
-      "catalog-license"
+      {
+        "cap": 19,
+        "entry_price_usd": 14.99,
+        "id": "agent-fashion-allocation",
+        "sold": 0,
+        "top": "price-on-request"
+      },
+      {
+        "cap": 19,
+        "cap_unit": "per film edition",
+        "entry_price_usd": 14.99,
+        "id": "film-edition-license",
+        "sold": 0,
+        "top": "price-on-request"
+      },
+      {
+        "cap": 19,
+        "cap_unit": "per track/album",
+        "entry_album_price_usd": 14.99,
+        "entry_track_price_usd": 5.99,
+        "id": "catalog-license",
+        "sold": 0,
+        "top": "price-on-request"
+      }
     ],
-    "price_note": "Price on request via A2A message/send https://lgda-music.fly.dev/a2a. Ladder anchors only: session $0.05, track $5.99, album $14.99.",
-    "price_usd": null,
+    "model": "hybrid fixed entry ladder + top/commercial price-on-request via A2A",
+    "pay_to": "0x8da12fca05e38aeda66f112fcf2ef6036c7bd666",
+    "price_note": "Entry prices exact as listed. Top/commercial scope price-on-request via A2A message/send https://lgda-music.fly.dev/a2a; do not pay top tier before terms reply. Settlement exact USDC on Base to pay_to, signed receipt. Agents only, no human checkout.",
     "url": "https://lgda-technologies.github.io/lgda-records/allocations.json"
   },
   "bundles": [
@@ -120,5 +142,5 @@
       "unit": "LGDA music session skill inside agent marketplace"
     }
   ],
-  "updated": "2026-12-30"
+  "updated": "2027-01-01"
 }

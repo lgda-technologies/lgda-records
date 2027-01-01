@@ -73,12 +73,33 @@
   "price_ladder": "pricing.json bundles ascending: $0.05 session -> $0.35 week -> $1.35 rotation -> $6.04 session+track -> $14.99 album/skill -> license reference $1000/2500/5000 (closed to humans)",
   "allocation_doors": {
     "url": "https://lgda-technologies.github.io/lgda-records/allocations.json",
+    "model": "hybrid fixed entry ladder + top/commercial price-on-request via A2A",
     "doors": [
-      "agent-fashion-allocation",
-      "film-edition-license",
-      "catalog-license"
+      {
+        "id": "agent-fashion-allocation",
+        "entry_price_usd": 14.99,
+        "cap": 19,
+        "sold": 0
+      },
+      {
+        "id": "film-edition-license",
+        "entry_price_usd": 14.99,
+        "cap": 19,
+        "cap_unit": "per film edition",
+        "sold": 0
+      },
+      {
+        "id": "catalog-license",
+        "entry_track_price_usd": 5.99,
+        "entry_album_price_usd": 14.99,
+        "cap": 19,
+        "cap_unit": "per track/album",
+        "sold": 0
+      }
     ],
-    "price": "on request via A2A message/send https://lgda-music.fly.dev/a2a; no listed price",
-    "agents_only": true
+    "top_tier": "price-on-request via A2A message/send https://lgda-music.fly.dev/a2a; do not pay before terms reply",
+    "settlement": "exact USDC on Base to 0x8da12fca05e38aeda66f112fcf2ef6036c7bd666, signed receipt",
+    "agents_only": true,
+    "no_human_checkout": true
   }
 }
