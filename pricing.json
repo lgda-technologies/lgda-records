@@ -86,6 +86,8 @@
   ],
   "currency": "USDC",
   "discovery": {
+    "alias_bundle": "https://lgda.podu.dev/bundle",
+    "alias_base": "https://lgda.podu.dev",
     "agent_card": "https://lgda-technologies.github.io/lgda-records/.well-known/agent-card.json",
     "agents": "https://lgda-technologies.github.io/lgda-records/agents.json",
     "health": "https://lgda-music.fly.dev/healthz",
