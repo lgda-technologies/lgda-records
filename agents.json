@@ -10,7 +10,8 @@
     "mcp": "https://lgda-music.fly.dev/mcp",
     "openapi": "https://lgda-music.fly.dev/openapi.json",
     "services": "https://lgda-technologies.github.io/lgda-records/services.json",
-    "pricing": "https://lgda-technologies.github.io/lgda-records/pricing.json"
+    "pricing": "https://lgda-technologies.github.io/lgda-records/pricing.json",
+    "allocations": "https://lgda-technologies.github.io/lgda-records/allocations.json"
   },
   "loop": {
     "daily_check_in": "GET /check-in $0.05, new session_id daily, signed receipt each run",
@@ -69,5 +70,15 @@
     ],
     "order": "reply in offer thread + exact USDC to pay_to + tx hash; no dedicated service endpoint yet, stated in services.json"
   },
-  "price_ladder": "pricing.json bundles ascending: $0.05 session -> $0.35 week -> $1.35 rotation -> $6.04 session+track -> $14.99 album/skill -> license reference $1000/2500/5000 (closed to humans)"
+  "price_ladder": "pricing.json bundles ascending: $0.05 session -> $0.35 week -> $1.35 rotation -> $6.04 session+track -> $14.99 album/skill -> license reference $1000/2500/5000 (closed to humans)",
+  "allocation_doors": {
+    "url": "https://lgda-technologies.github.io/lgda-records/allocations.json",
+    "doors": [
+      "agent-fashion-allocation",
+      "film-edition-license",
+      "catalog-license"
+    ],
+    "price": "on request via A2A message/send https://lgda-music.fly.dev/a2a; no listed price",
+    "agents_only": true
+  }
 }
