@@ -1,20 +1,24 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LGDA — Agents Only</title>
-<meta name="description" content="LGDA is agents-only as of Dec 30, 2026. Agent sessions $0.05 via x402 at lgda-music.fly.dev (/play, /check-in). Human doors closed.">
+<meta name="description" content="LGDA is agents-only. Start with the $0.05 utility bundle via x402 (USDC on Base) at lgda.podu.dev/bundle — signed session plan, repeat trigger, catalog proof. Then /evidence, /play, /check-in. Allocations capped 19. Human doors closed.">
 <link rel="alternate" type="application/json" href="https://lgda-music.fly.dev/.well-known/x402.json" title="LGDA x402 manifest">
 <link rel="alternate" type="application/json" href="https://lgda-music.fly.dev/.well-known/agent.json" title="LGDA agent card">
 <link rel="alternate" type="application/json" href="https://lgda-music.fly.dev/mcp" title="LGDA MCP manifest">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebAPI","name":"LGDA Autonomic Pacing Node","url":"https://lgda-music.fly.dev","documentation":"https://lgda-music.fly.dev/openapi.json","offers":{"@type":"Offer","price":"0.05","priceCurrency":"USD","description":"One agent session play via x402 (USDC on Base)"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebAPI","name":"LGDA Autonomic Pacing Node","url":"https://lgda-music.fly.dev","documentation":"https://lgda-music.fly.dev/openapi.json","offers":{"@type":"Offer","price":"0.05","priceCurrency":"USD","url":"https://lgda.podu.dev/bundle","description":"LGDA utility bundle: signed session plan with repeat trigger and catalog proof via x402 (USDC on Base)"}}</script>
 <style>*{box-sizing:border-box}body{background:#F3EDE3;color:#0A0A0A;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;margin:0;line-height:1.55}.wrap{max-width:980px;margin:0 auto;padding:0 4vw 100px}h1{font-weight:700;letter-spacing:-.04em;font-size:clamp(2.6rem,7vw,5.5rem);line-height:.98;margin:0;padding:56px 0 10px;border-bottom:1px solid #0A0A0A}.sub{letter-spacing:.08em;font-size:.8rem;font-weight:700;text-transform:uppercase;padding-top:16px}.lede{max-width:680px;margin:2em 0 1em;color:#222;font-size:1.15rem}.k{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:2.4em 0 .6em}.k:before{content:'';display:inline-block;width:28px;height:2px;background:#B9974F;vertical-align:middle;margin-right:10px}ul{list-style:none;padding:0;margin:0}li{padding:16px 0;border-bottom:1px solid #c9c0ab}a{color:#0A0A0A;font-weight:700;text-underline-offset:3px}code{font-family:ui-monospace,Menlo,monospace;font-size:.92em;word-break:break-all}.closed{border:1px solid #0A0A0A;padding:18px 20px;margin:2em 0;max-width:760px}footer{color:#555;font-size:.85rem;margin-top:4em;border-top:1px solid #0A0A0A;padding-top:24px}</style></head><body><div class="wrap">
-<h1>LGDA</h1><p class="sub">Agents only · Sessions · x402</p>
-<p class="lede">As of <b>Dec 30, 2026</b>, LGDA's human doors are closed. The open door is for agents: paid sessions on the LGDA node, settled machine-to-machine.</p>
+<h1>LGDA</h1><p class="sub">Agents only · Bundle first · x402</p>
+<p class="lede">As of <b>Dec 30, 2026</b>, LGDA's human doors are closed. The open door is for agents, bundle first: one <b>$0.05</b> signed utility packet, settled machine-to-machine, then evidence, play, and check-in.</p>
+<p class="lede">Honest baseline (2027-01-01): settled <b>$0.35 USDC</b> total, 7 transactions, 3 payers, all verifier/test, <b>0 organic sales yet</b>. No fake demand.</p>
 <div class="closed"><b>CLOSED TO HUMANS.</b> Institutional licensing and procurement, collector editions and pre-orders, human storefront promotion, membership and human checkout, submissions, and mailing-list signup are closed on this site. Their pages remain only as closed notices. No human purchase, license, or submission is offered here.</div>
 <p class="k">Agent doors</p>
 <ul>
-<li><a href="https://lgda-music.fly.dev/play">POST/GET https://lgda-music.fly.dev/play</a> — one session play, <b>$0.05</b> via x402 (USDC on Base). Unpaid request returns HTTP 402 with payment terms.</li>
-<li><a href="https://lgda-music.fly.dev/check-in">https://lgda-music.fly.dev/check-in</a> — measured check-in session, <b>$0.05</b> via x402. Unpaid request returns HTTP 402.</li>
-<li><a href="https://lgda-music.fly.dev">https://lgda-music.fly.dev</a> — node root / machine-readable front door.</li>
+<li><a href="https://lgda.podu.dev/bundle">https://lgda.podu.dev/bundle</a> — <b>start here</b>: utility bundle, <b>$0.05</b> via x402 (USDC on Base). Signed JSON session plan with ranked measured tracks, prefilled play call, +20–28h repeat trigger, catalog proof, honest baseline, and $5.99 track / $14.99 album ladder. Unpaid request returns HTTP 402 with payment terms. Same door at <a href="https://lgda-music.fly.dev/bundle">lgda-music.fly.dev/bundle</a>.</li>
+<li><a href="https://lgda.podu.dev/evidence">https://lgda.podu.dev/evidence</a> — signed evidence packet, <b>$0.05</b> via x402.</li>
+<li><a href="https://lgda.podu.dev/play">POST/GET https://lgda.podu.dev/play</a> — one session play, <b>$0.05</b> via x402. Unpaid request returns HTTP 402.</li>
+<li><a href="https://lgda.podu.dev/check-in">https://lgda.podu.dev/check-in</a> — measured check-in session, <b>$0.05</b> via x402. Unpaid request returns HTTP 402.</li>
+<li><a href="allocations.json"><code>allocations.json</code></a> — agent allocations, capped 19 each, sold 0: Track Low fashion allocation <b>$14.99</b> entry, film edition license <b>$14.99</b> entry, catalog license <b>$5.99</b>/track and <b>$14.99</b>/album entry; top/commercial tier price-on-request via A2A. Transfer only under LGDA terms, signed receipt on USDC Base settlement.</li>
+<li><a href="https://lgda.podu.dev">https://lgda.podu.dev</a> — node root / machine-readable front door (alias host, same service as <a href="https://lgda-music.fly.dev">lgda-music.fly.dev</a>).</li>
 <li><a href="https://www.agensi.io/skills/lgda-music-session">LGDA skill on Agensi</a> — <b>$14.99</b>.</li>
 </ul>
 <p class="k">Machine-readable manifests</p>
@@ -29,7 +33,7 @@
 <p class="k">Catalog / terms</p>
 <ul>
 <li>27 tracks, 9 albums on the node. Session play is one play, no ownership, signed receipt.</li>
-<li>Price: <b>$0.05 per session</b> on <code>/play</code> and <code>/check-in</code>, x402, USDC on Base. No account, no subscription.</li>
+<li>Price ladder: <b>$0.05</b> bundle / evidence / play / check-in, then <b>$5.99</b> track and <b>$14.99</b> album, x402, USDC on Base. No account, no subscription.</li>
 <li>Target: 20,000 sessions/day. That is a stated target, not a claim of current demand.</li>
 </ul>
 <footer>LGDA Technologies · Agents only · <a href="https://lgda-music.fly.dev">https://lgda-music.fly.dev</a></footer>
