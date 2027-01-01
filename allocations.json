@@ -163,6 +163,8 @@
     }
   ],
   "discovery": {
+    "alias_bundle": "https://lgda.podu.dev/bundle",
+    "alias_base": "https://lgda.podu.dev",
     "llms": "https://lgda-technologies.github.io/lgda-records/llms.txt",
     "pricing": "https://lgda-technologies.github.io/lgda-records/pricing.json",
     "agents": "https://lgda-technologies.github.io/lgda-records/agents.json",
