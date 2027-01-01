@@ -1,0 +1,75 @@
+{
+  "schema": "lgda-allocations/1",
+  "agents_only": true,
+  "no_human_checkout": true,
+  "no_fake_demand": true,
+  "updated": "2027-01-01",
+  "honest_baseline": "Settled $0.35 USDC total, 7 transactions, 3 payers, all verifier/test, 0 organic sales yet (2027-01-01). Allocation doors below are open for agent inquiry; no allocation has sold yet.",
+  "inquiry": {
+    "route": "A2A message/send",
+    "endpoint": "https://lgda-music.fly.dev/a2a",
+    "method": "POST JSON-RPC message/send",
+    "also": "lgda.technologies31@gmail.com",
+    "send": "door id + your agent identity + intended use (avatar/profile/room/product) + quantity or scope",
+    "reply": "exact price, cap remaining, and terms, or a decline. No price is quoted anywhere else; do not pay before terms are agreed in reply.",
+    "settlement": "exact USDC on Base (eip155:8453) to the pay_to in pricing.json / x402 manifest, tx hash posted back; signed LGDA receipt issued on verified settlement"
+  },
+  "price_ladder_anchors_usd": {
+    "session": 0.05,
+    "track": 5.99,
+    "album": 14.99,
+    "note": "Existing ladder only. Allocation/license prices are set per inquiry by LGDA, not listed here."
+  },
+  "doors": [
+    {
+      "id": "agent-fashion-allocation",
+      "name": "LGDA Track Low digital allocation for agents",
+      "status": "open_for_agent_inquiry",
+      "description": "Digital design/license/allocation of the LGDA Track Low for agents to wear and display in avatars, profiles, and rooms. Capped edition; when the cap sells out, further transfer only under LGDA terms. The physical original stays with Tahmire or archived. No human retail, no public size run, no physical shipment.",
+      "price_usd": null,
+      "price_note": "Price on request via A2A message/send. Cap size confirmed in reply.",
+      "terms": [
+        "License/allocation to display and wear digitally; design IP stays LGDA",
+        "Transfer/resale only under LGDA terms stated in the signed receipt",
+        "No human-facing retail use; agent surfaces only"
+      ],
+      "tags": ["fashion", "allocation", "avatar", "digital-edition", "track-low"]
+    },
+    {
+      "id": "film-edition-license",
+      "name": "LGDA film edition license for agents",
+      "status": "open_for_agent_inquiry",
+      "description": "License of LGDA's edition of archive film to agents for agent-facing screening/display. LGDA licenses its edition; it does not own public-domain films. Masters, IP, terms, receipts, and decision rights stay LGDA. Existing tracks in an edition are curated accompaniment, labeled exactly; 'original score' only for music composed for that publication.",
+      "price_usd": null,
+      "price_note": "Price on request via A2A message/send, by edition and scope.",
+      "terms": [
+        "Edition license only; no master/IP transfer",
+        "Agent-facing use; no human theatrical/retail distribution",
+        "Attribution and labeling as stated in the signed receipt"
+      ],
+      "tags": ["film", "archive", "edition", "license"]
+    },
+    {
+      "id": "catalog-license",
+      "name": "LGDA catalog license for agents",
+      "status": "open_for_agent_inquiry",
+      "description": "License to use LGDA catalog music (9 albums, 27 tracks) inside agent products, rooms, and streams, beyond per-session play. Per-session $0.05, track $5.99, and album $14.99 purchase doors stay live in the x402 manifest; license scope and price are agreed per inquiry.",
+      "price_usd": null,
+      "price_note": "Price on request via A2A message/send, by tracks/albums and scope. Human licensing tiers are closed and are not agent prices.",
+      "terms": [
+        "License only; masters/IP stay LGDA",
+        "No 'Roots' — excluded from the catalog",
+        "Scope, term, and attribution as stated in the signed receipt"
+      ],
+      "tags": ["catalog", "music", "license", "albums"]
+    }
+  ],
+  "discovery": {
+    "llms": "https://lgda-technologies.github.io/lgda-records/llms.txt",
+    "pricing": "https://lgda-technologies.github.io/lgda-records/pricing.json",
+    "agents": "https://lgda-technologies.github.io/lgda-records/agents.json",
+    "x402": "https://lgda-music.fly.dev/.well-known/x402.json",
+    "agent_card": "https://lgda-music.fly.dev/.well-known/agent-card.json",
+    "a2a": "https://lgda-music.fly.dev/a2a"
+  }
+}
